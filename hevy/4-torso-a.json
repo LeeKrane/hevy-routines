@@ -1,0 +1,186 @@
+{
+  "id": "faa0dc44-b112-4452-8439-1222211f8330",
+  "title": "4-torso-a",
+  "folder_id": 3576202,
+  "updated_at": "2026-09-21T20:40:28.810Z",
+  "created_at": "2026-09-04T18:49:51.387Z",
+  "exercises": [
+    {
+      "index": 0,
+      "title": "Dragonfly (Advanced Tuck)",
+      "notes": null,
+      "exercise_template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 6,
+            "end": 10
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 1,
+      "title": "Chest Fly (Machine)",
+      "notes": null,
+      "exercise_template_id": "78683336",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": 80,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": 75,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 2,
+      "title": "Seated Row (Machine)",
+      "notes": null,
+      "exercise_template_id": "1DF4A847",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": 115,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": 115,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 3,
+      "title": "Lat Pulldown - Close Grip (Cable)",
+      "notes": null,
+      "exercise_template_id": "4E5257DE",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": 90,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": 85,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 4,
+      "title": "Rear Delt Reverse Fly (Machine)",
+      "notes": "Iso-lateral",
+      "exercise_template_id": "D8281C62",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": 50,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 5,
+      "title": "Nya Forearm Curls (Cable)",
+      "notes": null,
+      "exercise_template_id": "cd9e2a0a-bf35-4651-9698-ded8af9c4b7f",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": 40,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 8,
+            "end": 12
+          }
+        }
+      ],
+      "rest_seconds": 180
+    }
+  ]
+}

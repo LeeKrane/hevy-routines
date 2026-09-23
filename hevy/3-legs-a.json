@@ -1,0 +1,182 @@
+{
+  "id": "3c7cb7b7-2e78-444d-834f-93f3ff963f4d",
+  "title": "3-legs-a",
+  "folder_id": 3576202,
+  "updated_at": "2026-09-20T20:57:06.544Z",
+  "created_at": "2026-09-04T18:49:50.018Z",
+  "exercises": [
+    {
+      "index": 0,
+      "title": "Lying Leg Curl (Machine)",
+      "notes": null,
+      "exercise_template_id": "B8127AD1",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": 105,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": 105,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 1,
+      "title": "Hack Squat (Machine)",
+      "notes": null,
+      "exercise_template_id": "1E42FD5F",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": 70,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": 67.5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 240
+    },
+    {
+      "index": 2,
+      "title": "Leg Extension (Machine)",
+      "notes": null,
+      "exercise_template_id": "75A4F6C4",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": 135,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": 135,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 3,
+      "title": "Hip Adduction (Machine)",
+      "notes": null,
+      "exercise_template_id": "8BEBFED6",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": 135,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 8,
+            "end": 10
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 4,
+      "title": "Hip Abduction (Machine)",
+      "notes": null,
+      "exercise_template_id": "F4B4C6EE",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": 80,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 8,
+            "end": 10
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 5,
+      "title": "Stretching",
+      "notes": "L-sit",
+      "exercise_template_id": "527DA061",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 63,
+          "custom_metric": null
+        }
+      ],
+      "rest_seconds": 0
+    }
+  ]
+}

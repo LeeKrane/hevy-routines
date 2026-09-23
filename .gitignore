@@ -1,0 +1,19 @@
+# secrets
+.env
+
+# regenerable API cache (python3 hevy.py templates)
+cache/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# editor / os
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# local claude code settings
+.claude/settings.local.json
