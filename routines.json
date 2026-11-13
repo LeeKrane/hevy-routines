@@ -1,32 +1,14 @@
 {
-  "folder_title": "ppl-ta-tl",
+  "folder_title": "push-pull",
   "routines": [
     {
-      "title": "1-pull",
-      "hevy_id": "eeca7735-7157-455a-8121-77abbe23e44d",
-      "notes": "Dragonfly first. Every working set to failure. Preacher curl last.",
+      "title": "1-pull-a",
+      "hevy_id": "670920e4-ed8f-4fb8-8ece-7a9b6b9465ad",
+      "notes": "",
       "exercises": [
         {
-          "exercise": "Dragonfly (Advanced Tuck)",
-          "search": [
-            "dragon"
-          ],
-          "template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
-          "kind": "reps",
-          "sets": 1,
-          "rep_range": [
-            6,
-            10
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Lat Pulldown - Close Grip (Cable)",
-          "search": [
-            "pulldown",
-            "close"
-          ],
-          "template_id": "4E5257DE",
+          "exercise": "Lat Pulldown (Cable)",
+          "template_id": "6A6C31A5",
           "kind": "weight_reps",
           "sets": 2,
           "rep_range": [
@@ -37,9 +19,6 @@
         },
         {
           "exercise": "Seated Row (Machine)",
-          "search": [
-            "seated row"
-          ],
           "template_id": "1DF4A847",
           "kind": "weight_reps",
           "sets": 2,
@@ -51,13 +30,9 @@
         },
         {
           "exercise": "Rear Delt Reverse Fly (Machine)",
-          "search": [
-            "rear delt",
-            "reverse fly"
-          ],
           "template_id": "D8281C62",
           "kind": "weight_reps",
-          "sets": 1,
+          "sets": 2,
           "rep_range": [
             5,
             8
@@ -66,25 +41,7 @@
           "notes": "Iso-lateral"
         },
         {
-          "exercise": "Shrug (Smith Machine)",
-          "search": [
-            "shrug",
-            "smith"
-          ],
-          "template_id": "742E5BD5",
-          "kind": "weight_reps",
-          "sets": 1,
-          "rep_range": [
-            8,
-            10
-          ],
-          "rest_seconds": 180
-        },
-        {
           "exercise": "Preacher Curls (Machine Plates)",
-          "search": [
-            "preacher"
-          ],
           "template_id": "6b3be749-7b93-4a2c-929c-8f7fc95ca9e3",
           "kind": "weight_reps",
           "sets": 2,
@@ -96,10 +53,6 @@
         },
         {
           "exercise": "Dead Hang (False Grip)",
-          "search": [
-            "dead hang",
-            "false"
-          ],
           "template_id": "563d5f4e-3cea-4d9f-b330-91948c501cd8",
           "kind": "duration",
           "sets": 1,
@@ -109,18 +62,15 @@
       ]
     },
     {
-      "title": "2-push",
-      "hevy_id": "eae09a32-47da-4095-b6c7-3cdff63c68ab",
-      "notes": "Dragonfly first. Every working set to failure.",
+      "title": "2-push-a",
+      "hevy_id": "568bee7b-e91d-42f9-9837-440231d72237",
+      "notes": "",
       "exercises": [
         {
           "exercise": "Dragonfly (Advanced Tuck)",
-          "search": [
-            "dragon"
-          ],
           "template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
           "kind": "reps",
-          "sets": 1,
+          "sets": 2,
           "rep_range": [
             6,
             10
@@ -128,25 +78,19 @@
           "rest_seconds": 180
         },
         {
-          "exercise": "Planche-Lean Push Up",
-          "search": [
-            "planche"
-          ],
-          "template_id": "30a77a2f-f2d6-4af3-af30-e10528f1702f",
+          "exercise": "Push Up - Close Grip",
+          "template_id": "947DAC23",
           "kind": "reps",
           "sets": 2,
           "rep_range": [
-            3,
-            6
+            5,
+            8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "notes": "Decline, deficit"
         },
         {
           "exercise": "Chest Fly (Machine)",
-          "search": [
-            "chest fly",
-            "machine"
-          ],
           "template_id": "78683336",
           "kind": "weight_reps",
           "sets": 2,
@@ -158,10 +102,6 @@
         },
         {
           "exercise": "Lateral Raise (Machine)",
-          "search": [
-            "lateral raise",
-            "machine"
-          ],
           "template_id": "D5D0354D",
           "kind": "weight_reps",
           "sets": 2,
@@ -172,137 +112,28 @@
           "rest_seconds": 180
         },
         {
-          "exercise": "Triceps Pushdown",
-          "search": [
-            "pushdown"
-          ],
-          "template_id": "93A552C6",
+          "exercise": "Overhead Triceps Extension (Cable)",
+          "template_id": "B5EFBF9C",
           "kind": "weight_reps",
           "sets": 2,
           "rep_range": [
             5,
             8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "notes": "Iso-lateral, no attachment, deep (~45\u00b0)"
         }
       ]
     },
     {
-      "title": "3-legs-a",
-      "hevy_id": "3c7cb7b7-2e78-444d-834f-93f3ff963f4d",
-      "notes": "Dragonfly first. Leg curls before hack squat. L-sit stretch at the end.",
+      "title": "3-pull-b",
+      "hevy_id": "c19a21c6-ba4b-432a-9795-ab38e7294c1e",
+      "notes": "",
       "exercises": [
         {
-          "exercise": "Lying Leg Curl (Machine)",
-          "search": [
-            "lying leg curl"
-          ],
-          "template_id": "B8127AD1",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Hack Squat (Machine)",
-          "search": [
-            "hack squat"
-          ],
-          "template_id": "1E42FD5F",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 240
-        },
-        {
-          "exercise": "Leg Extension (Machine)",
-          "search": [
-            "leg extension"
-          ],
-          "template_id": "75A4F6C4",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Hip Adduction (Machine)",
-          "search": [
-            "adductor"
-          ],
-          "template_id": "8BEBFED6",
-          "kind": "weight_reps",
-          "sets": 1,
-          "rep_range": [
-            8,
-            10
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Hip Abduction (Machine)",
-          "search": [
-            "abductor"
-          ],
-          "template_id": "F4B4C6EE",
-          "kind": "weight_reps",
-          "sets": 1,
-          "rep_range": [
-            8,
-            10
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Stretching",
-          "search": [
-            "stretch"
-          ],
-          "template_id": "527DA061",
-          "kind": "duration",
-          "sets": 1,
-          "duration_seconds": 63,
-          "rest_seconds": 0,
-          "notes": "L-sit"
-        }
-      ]
-    },
-    {
-      "title": "4-torso-a",
-      "hevy_id": "faa0dc44-b112-4452-8439-1222211f8330",
-      "notes": "Dragonfly first. Flies only today. Row before pulldown.",
-      "exercises": [
-        {
-          "exercise": "Dragonfly (Advanced Tuck)",
-          "search": [
-            "dragon"
-          ],
-          "template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
+          "exercise": "Pull Up",
+          "template_id": "1B2B1E7C",
           "kind": "reps",
-          "sets": 1,
-          "rep_range": [
-            6,
-            10
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Chest Fly (Machine)",
-          "search": [
-            "chest fly",
-            "machine"
-          ],
-          "template_id": "78683336",
-          "kind": "weight_reps",
           "sets": 2,
           "rep_range": [
             5,
@@ -311,26 +142,8 @@
           "rest_seconds": 180
         },
         {
-          "exercise": "Seated Row (Machine)",
-          "search": [
-            "seated row"
-          ],
-          "template_id": "1DF4A847",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Lat Pulldown - Close Grip (Cable)",
-          "search": [
-            "pulldown",
-            "close"
-          ],
-          "template_id": "4E5257DE",
+          "exercise": "Bent Over Row (Barbell)",
+          "template_id": "55E6546F",
           "kind": "weight_reps",
           "sets": 2,
           "rep_range": [
@@ -341,13 +154,9 @@
         },
         {
           "exercise": "Rear Delt Reverse Fly (Machine)",
-          "search": [
-            "rear delt",
-            "reverse fly"
-          ],
           "template_id": "D8281C62",
           "kind": "weight_reps",
-          "sets": 1,
+          "sets": 2,
           "rep_range": [
             5,
             8
@@ -356,10 +165,18 @@
           "notes": "Iso-lateral"
         },
         {
-          "exercise": "Nya Forearm Curls (Cable)",
-          "search": [
-            "forearm"
+          "exercise": "Hammer Preacher Curls (Machine Plates)",
+          "template_id": "b4460625-4c5e-4be0-9a61-2c7e7686aa1d",
+          "kind": "weight_reps",
+          "sets": 2,
+          "rep_range": [
+            5,
+            8
           ],
+          "rest_seconds": 180
+        },
+        {
+          "exercise": "Nya Forearm Curls (Cable)",
           "template_id": "cd9e2a0a-bf35-4651-9698-ded8af9c4b7f",
           "kind": "weight_reps",
           "sets": 1,
@@ -372,123 +189,12 @@
       ]
     },
     {
-      "title": "5-arms-delts",
-      "hevy_id": "1c838f1e-29ab-4db0-be5b-3ff4ebcf240d",
-      "notes": "Dragonfly first. Overhead extensions only today, no pushdowns.",
+      "title": "4-push-b",
+      "hevy_id": "572ae58b-2529-474e-8c91-048bf713ddf3",
+      "notes": "",
       "exercises": [
-        {
-          "exercise": "Dragonfly (Advanced Tuck)",
-          "search": [
-            "dragon"
-          ],
-          "template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
-          "kind": "reps",
-          "sets": 1,
-          "rep_range": [
-            6,
-            10
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Lateral Raise (Machine)",
-          "search": [
-            "lateral raise",
-            "machine"
-          ],
-          "template_id": "D5D0354D",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Preacher Curls (Machine Plates)",
-          "search": [
-            "preacher"
-          ],
-          "template_id": "6b3be749-7b93-4a2c-929c-8f7fc95ca9e3",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Hammer Curl (Dumbbell)",
-          "search": [
-            "hammer curl"
-          ],
-          "template_id": "7E3BC8B6",
-          "kind": "weight_reps",
-          "sets": 1,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Overhead Triceps Extension (Cable)",
-          "search": [
-            "overhead",
-            "triceps",
-            "cable"
-          ],
-          "template_id": "B5EFBF9C",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180,
-          "notes": "Iso-lateral, no attachment, deep (~45\u00b0)"
-        },
-        {
-          "exercise": "Dead Hang (False Grip)",
-          "search": [
-            "dead hang",
-            "false"
-          ],
-          "template_id": "563d5f4e-3cea-4d9f-b330-91948c501cd8",
-          "kind": "duration",
-          "sets": 1,
-          "duration_seconds": 0,
-          "rest_seconds": 180
-        }
-      ]
-    },
-    {
-      "title": "6-torso-b",
-      "hevy_id": "855ab098-e12b-4e40-a006-f14bc89cd71a",
-      "notes": "Dragonfly first. Fly then push-ups. Pulldown before row.",
-      "exercises": [
-        {
-          "exercise": "Dragonfly (Advanced Tuck)",
-          "search": [
-            "dragon"
-          ],
-          "template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
-          "kind": "reps",
-          "sets": 1,
-          "rep_range": [
-            6,
-            10
-          ],
-          "rest_seconds": 180
-        },
         {
           "exercise": "Chest Fly (Machine)",
-          "search": [
-            "chest fly",
-            "machine"
-          ],
           "template_id": "78683336",
           "kind": "weight_reps",
           "sets": 2,
@@ -499,137 +205,22 @@
           "rest_seconds": 180
         },
         {
-          "exercise": "Planche-Lean Push Up",
-          "search": [
-            "planche"
-          ],
-          "template_id": "30a77a2f-f2d6-4af3-af30-e10528f1702f",
+          "exercise": "Push Up - Close Grip",
+          "template_id": "947DAC23",
           "kind": "reps",
           "sets": 2,
-          "rep_range": [
-            3,
-            6
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Lat Pulldown - Close Grip (Cable)",
-          "search": [
-            "pulldown",
-            "close"
-          ],
-          "template_id": "4E5257DE",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Seated Row (Machine)",
-          "search": [
-            "seated row"
-          ],
-          "template_id": "1DF4A847",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Rear Delt Reverse Fly (Machine)",
-          "search": [
-            "rear delt",
-            "reverse fly"
-          ],
-          "template_id": "D8281C62",
-          "kind": "weight_reps",
-          "sets": 1,
           "rep_range": [
             5,
             8
           ],
           "rest_seconds": 180,
-          "notes": "Iso-lateral"
-        }
-      ]
-    },
-    {
-      "title": "7-legs-b",
-      "hevy_id": "8b787856-cb8e-4928-a512-d6f4b5a8a1d0",
-      "notes": "Dragonfly first. Leg curls before RDL. L-sit stretch at the end.",
-      "exercises": [
-        {
-          "exercise": "Lying Leg Curl (Machine)",
-          "search": [
-            "lying leg curl"
-          ],
-          "template_id": "B8127AD1",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Romanian Deadlift (Barbell)",
-          "search": [
-            "romanian deadlift",
-            "barbell"
-          ],
-          "template_id": "2B4B7310",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 240
-        },
-        {
-          "exercise": "Leg Extension (Machine)",
-          "search": [
-            "leg extension"
-          ],
-          "template_id": "75A4F6C4",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Standing Calf Raise (Machine)",
-          "search": [
-            "standing calf raise"
-          ],
-          "template_id": "E05C2C38",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            8,
-            10
-          ],
-          "rest_seconds": 180
+          "notes": "Decline, deficit"
         },
         {
           "exercise": "Lateral Raise (Machine)",
-          "search": [
-            "lateral raise",
-            "machine"
-          ],
           "template_id": "D5D0354D",
           "kind": "weight_reps",
-          "sets": 1,
+          "sets": 2,
           "rep_range": [
             5,
             8
@@ -637,16 +228,15 @@
           "rest_seconds": 180
         },
         {
-          "exercise": "Stretching",
-          "search": [
-            "stretch"
+          "exercise": "Triceps Pushdown",
+          "template_id": "93A552C6",
+          "kind": "weight_reps",
+          "sets": 2,
+          "rep_range": [
+            5,
+            8
           ],
-          "template_id": "527DA061",
-          "kind": "duration",
-          "sets": 1,
-          "duration_seconds": 120,
-          "rest_seconds": 0,
-          "notes": "L-sit"
+          "rest_seconds": 180
         }
       ]
     }

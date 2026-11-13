@@ -1,0 +1,172 @@
+{
+  "id": "670920e4-ed8f-4fb8-8ece-7a9b6b9465ad",
+  "title": "1-pull-a",
+  "folder_id": 4069295,
+  "updated_at": "2026-11-12T21:51:20.055Z",
+  "created_at": "2026-11-10T22:17:13.971Z",
+  "exercises": [
+    {
+      "index": 0,
+      "title": "Lat Pulldown (Cable)",
+      "notes": null,
+      "exercise_template_id": "6A6C31A5",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": 90,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": 90,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 1,
+      "title": "Seated Row (Machine)",
+      "notes": null,
+      "exercise_template_id": "1DF4A847",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 2,
+      "title": "Rear Delt Reverse Fly (Machine)",
+      "notes": "Iso-lateral",
+      "exercise_template_id": "D8281C62",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 3,
+      "title": "Preacher Curls (Machine Plates)",
+      "notes": null,
+      "exercise_template_id": "6b3be749-7b93-4a2c-929c-8f7fc95ca9e3",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 4,
+      "title": "Dead Hang (False Grip)",
+      "notes": null,
+      "exercise_template_id": "563d5f4e-3cea-4d9f-b330-91948c501cd8",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 60,
+          "custom_metric": null
+        }
+      ],
+      "rest_seconds": 180
+    }
+  ]
+}

@@ -6,10 +6,14 @@ CLI mirroring a Hevy workout split into local JSON. Standard library only.
 before making any other change or claim about the current split — never
 assume `routines.json` is up to date.
 
-Never add PUT/DELETE or any other destructive call. `request()` in
-`hevy.py` asserts `method in {"GET", "POST"}` — keep that assertion.
-`create-routines` only ever creates new routines (skips existing titles);
-it must never update or delete one.
+Only update routines managed by this repo: those listed in
+`routines.json` (with a `hevy_id`) that live in the Hevy folder named by
+its `folder_title`. Never update any other routine or folder, and never
+add DELETE. `request()` in `hevy.py` asserts
+`method in {"GET", "POST", "PUT"}` — keep that assertion.
+`update-routines` checks each target's folder on Hevy before any PUT —
+keep that check. `create-routines` only ever creates new routines (skips
+existing titles).
 
 ## Editing flow
 
@@ -19,6 +23,8 @@ it must never update or delete one.
    `routines.json`.
 3. `python3 hevy.py create-routines --folder-id <id> --apply` — only for
    routine titles that don't exist in Hevy yet.
+   `python3 hevy.py update-routines --title <title> --apply` — overwrite
+   an existing managed routine with its `routines.json` entry, then `pull`.
 4. `python3 hevy.py readme` — run this after every `pull` to keep
    README.md's split tables in sync.
 

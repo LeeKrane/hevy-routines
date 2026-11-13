@@ -1,0 +1,176 @@
+{
+  "id": "c19a21c6-ba4b-432a-9795-ab38e7294c1e",
+  "title": "3-pull-b",
+  "folder_id": 4069295,
+  "updated_at": "2026-11-13T15:58:21.661Z",
+  "created_at": "2026-11-10T22:17:17.227Z",
+  "exercises": [
+    {
+      "index": 0,
+      "title": "Pull Up",
+      "notes": null,
+      "exercise_template_id": "1B2B1E7C",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 1,
+      "title": "Bent Over Row (Barbell)",
+      "notes": null,
+      "exercise_template_id": "55E6546F",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 2,
+      "title": "Rear Delt Reverse Fly (Machine)",
+      "notes": "Iso-lateral",
+      "exercise_template_id": "D8281C62",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 3,
+      "title": "Hammer Preacher Curls (Machine Plates)",
+      "notes": null,
+      "exercise_template_id": "b4460625-4c5e-4be0-9a61-2c7e7686aa1d",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 4,
+      "title": "Nya Forearm Curls (Cable)",
+      "notes": null,
+      "exercise_template_id": "cd9e2a0a-bf35-4651-9698-ded8af9c4b7f",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 8,
+            "end": 12
+          }
+        }
+      ],
+      "rest_seconds": 180
+    }
+  ]
+}

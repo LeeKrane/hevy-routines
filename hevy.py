@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """CLI for building Hevy routines from routines.json.
 
-Standard library only. Only ever issues GET or POST requests to the Hevy
-API -- never PUT or DELETE. The Hevy API itself has no delete endpoints.
+Standard library only. Issues GET, POST and PUT requests to the Hevy API --
+never DELETE. PUT is only used by `update-routines`, and only on routines
+that live in the folder named by routines.json's folder_title.
 """
 
 import argparse
@@ -70,8 +71,8 @@ def get_api_key():
 # ---------------------------------------------------------------------------
 
 def request(method, path, api_key, params=None, json_body=None, timeout=30):
-    """Single request helper. Only GET and POST are ever allowed."""
-    assert method in {"GET", "POST"}, f"refusing to issue {method} request"
+    """Single request helper. Only GET, POST and PUT are ever allowed."""
+    assert method in {"GET", "POST", "PUT"}, f"refusing to issue {method} request"
 
     url = f"{BASE_URL}{path}"
     if params:
@@ -639,6 +640,65 @@ def cmd_create_routines(args):
 
 
 # ---------------------------------------------------------------------------
+# subcommand: update-routines
+# ---------------------------------------------------------------------------
+
+def cmd_update_routines(args):
+    spec = load_routines_spec()
+    mapping = load_mapping()
+    folder_title = spec.get("folder_title")
+    if not folder_title:
+        sys.exit(f"{ROUTINES_SPEC_PATH} has no folder_title.")
+
+    selected = [
+        r for r in spec.get("routines", []) if not args.title or r["title"] in args.title
+    ]
+    missing = set(args.title or []) - {r["title"] for r in selected}
+    if missing:
+        sys.exit(f"Not in {ROUTINES_SPEC_PATH}: {', '.join(sorted(missing))}")
+    unsynced = [r["title"] for r in selected if not r.get("hevy_id")]
+    if unsynced:
+        sys.exit(
+            f"No hevy_id for {', '.join(unsynced)}. Create them with "
+            "create-routines and run pull first."
+        )
+
+    bodies = []
+    for routine_entry in selected:
+        body = build_routine_body(routine_entry, None, mapping)
+        del body["routine"]["folder_id"]
+        bodies.append((routine_entry, body))
+
+    if not args.apply:
+        for _, body in bodies:
+            print(json.dumps(body, indent=2))
+        return
+
+    api_key = get_api_key()
+    folders = fetch_all_pages(
+        api_key, "/v1/routine_folders", "routine_folders", page_size=10
+    )
+    folder = next((f for f in folders if f.get("title") == folder_title), None)
+    if folder is None:
+        sys.exit(f"No routine folder titled {folder_title!r} found on Hevy.")
+
+    # Refuse up front if any target routine sits outside the managed folder.
+    for routine_entry, _ in bodies:
+        hevy_id = routine_entry["hevy_id"]
+        live = request("GET", f"/v1/routines/{hevy_id}", api_key).get("routine", {})
+        if live.get("folder_id") != folder.get("id"):
+            sys.exit(
+                f"Refusing to update {routine_entry['title']!r} ({hevy_id}): "
+                f"it is not in folder {folder_title!r}."
+            )
+
+    for routine_entry, body in bodies:
+        request("PUT", f"/v1/routines/{routine_entry['hevy_id']}", api_key, json_body=body)
+        print(f"Updated {routine_entry['title']!r}: id={routine_entry['hevy_id']}")
+        time.sleep(1)
+
+
+# ---------------------------------------------------------------------------
 # subcommand: create-exercise
 # ---------------------------------------------------------------------------
 
@@ -785,7 +845,7 @@ def cmd_readme(args):
 def build_parser():
     parser = argparse.ArgumentParser(
         prog="hevy.py",
-        description="Build Hevy routines from routines.json. GET/POST only, never PUT/DELETE.",
+        description="Build Hevy routines from routines.json. Never issues DELETE.",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
@@ -815,6 +875,16 @@ def build_parser():
     p.add_argument("--folder-id", required=True)
     p.add_argument("--apply", action="store_true", help="Actually POST the routines.")
     p.set_defaults(func=cmd_create_routines)
+
+    p = sub.add_parser(
+        "update-routines",
+        help="Overwrite routines in the managed folder with their routines.json entries.",
+    )
+    p.add_argument(
+        "--title", action="append", help="Only update this routine (repeatable)."
+    )
+    p.add_argument("--apply", action="store_true", help="Actually PUT the routines.")
+    p.set_defaults(func=cmd_update_routines)
 
     p = sub.add_parser("create-exercise", help="Create a custom exercise template.")
     p.add_argument("--title", required=True)

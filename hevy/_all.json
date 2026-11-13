@@ -1,45 +1,22 @@
 [
   {
-    "id": "eeca7735-7157-455a-8121-77abbe23e44d",
-    "title": "1-pull",
-    "folder_id": 3576202,
-    "updated_at": "2026-09-18T20:16:43.610Z",
-    "created_at": "2026-09-04T18:49:47.264Z",
+    "id": "670920e4-ed8f-4fb8-8ece-7a9b6b9465ad",
+    "title": "1-pull-a",
+    "folder_id": 4069295,
+    "updated_at": "2026-11-12T21:51:20.055Z",
+    "created_at": "2026-11-10T22:17:13.971Z",
     "exercises": [
       {
         "index": 0,
-        "title": "Dragonfly (Advanced Tuck)",
+        "title": "Lat Pulldown (Cable)",
         "notes": null,
-        "exercise_template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
+        "exercise_template_id": "6A6C31A5",
         "superset_id": null,
         "sets": [
           {
             "index": 0,
             "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 6,
-              "end": 10
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 1,
-        "title": "Lat Pulldown - Close Grip (Cable)",
-        "notes": null,
-        "exercise_template_id": "4E5257DE",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 93,
+            "weight_kg": 90,
             "reps": null,
             "distance_meters": null,
             "duration_seconds": null,
@@ -52,7 +29,43 @@
           {
             "index": 1,
             "type": "normal",
-            "weight_kg": 86,
+            "weight_kg": 90,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
+          }
+        ],
+        "rest_seconds": 180
+      },
+      {
+        "index": 1,
+        "title": "Seated Row (Machine)",
+        "notes": null,
+        "exercise_template_id": "1DF4A847",
+        "superset_id": null,
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": null,
             "reps": null,
             "distance_meters": null,
             "duration_seconds": null,
@@ -67,15 +80,15 @@
       },
       {
         "index": 2,
-        "title": "Seated Row (Machine)",
-        "notes": null,
-        "exercise_template_id": "1DF4A847",
+        "title": "Rear Delt Reverse Fly (Machine)",
+        "notes": "Iso-lateral",
+        "exercise_template_id": "D8281C62",
         "superset_id": null,
         "sets": [
           {
             "index": 0,
             "type": "normal",
-            "weight_kg": 86,
+            "weight_kg": null,
             "reps": null,
             "distance_meters": null,
             "duration_seconds": null,
@@ -103,13 +116,26 @@
       },
       {
         "index": 3,
-        "title": "Rear Delt Reverse Fly (Machine)",
-        "notes": "Iso-lateral",
-        "exercise_template_id": "D8281C62",
+        "title": "Preacher Curls (Machine Plates)",
+        "notes": null,
+        "exercise_template_id": "6b3be749-7b93-4a2c-929c-8f7fc95ca9e3",
         "superset_id": null,
         "sets": [
           {
             "index": 0,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
+          },
+          {
+            "index": 1,
             "type": "normal",
             "weight_kg": null,
             "reps": null,
@@ -126,65 +152,6 @@
       },
       {
         "index": 4,
-        "title": "Shrug (Smith Machine)",
-        "notes": null,
-        "exercise_template_id": "742E5BD5",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 8,
-              "end": 10
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 5,
-        "title": "Preacher Curls (Machine Plates)",
-        "notes": null,
-        "exercise_template_id": "6b3be749-7b93-4a2c-929c-8f7fc95ca9e3",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 70,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": 60,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 6,
         "title": "Dead Hang (False Grip)",
         "notes": null,
         "exercise_template_id": "563d5f4e-3cea-4d9f-b330-91948c501cd8",
@@ -205,11 +172,11 @@
     ]
   },
   {
-    "id": "eae09a32-47da-4095-b6c7-3cdff63c68ab",
-    "title": "2-push",
-    "folder_id": 3576202,
-    "updated_at": "2026-09-19T20:15:46.157Z",
-    "created_at": "2026-09-04T18:49:48.636Z",
+    "id": "568bee7b-e91d-42f9-9837-440231d72237",
+    "title": "2-push-a",
+    "folder_id": 4069295,
+    "updated_at": "2026-11-10T22:17:15.582Z",
+    "created_at": "2026-11-10T22:17:15.582Z",
     "exercises": [
       {
         "index": 0,
@@ -230,15 +197,28 @@
               "start": 6,
               "end": 10
             }
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 6,
+              "end": 10
+            }
           }
         ],
         "rest_seconds": 180
       },
       {
         "index": 1,
-        "title": "Planche-Lean Push Up",
-        "notes": null,
-        "exercise_template_id": "30a77a2f-f2d6-4af3-af30-e10528f1702f",
+        "title": "Push Up - Close Grip",
+        "notes": "Decline, deficit",
+        "exercise_template_id": "947DAC23",
         "superset_id": null,
         "sets": [
           {
@@ -250,8 +230,8 @@
             "duration_seconds": null,
             "custom_metric": null,
             "rep_range": {
-              "start": 3,
-              "end": 6
+              "start": 5,
+              "end": 8
             }
           },
           {
@@ -263,8 +243,8 @@
             "duration_seconds": null,
             "custom_metric": null,
             "rep_range": {
-              "start": 3,
-              "end": 6
+              "start": 5,
+              "end": 8
             }
           }
         ],
@@ -316,43 +296,7 @@
           {
             "index": 0,
             "type": "normal",
-            "weight_kg": 70,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": 65,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 4,
-        "title": "Triceps Pushdown",
-        "notes": null,
-        "exercise_template_id": "93A552C6",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 30,
+            "weight_kg": null,
             "reps": null,
             "distance_meters": null,
             "duration_seconds": null,
@@ -366,501 +310,6 @@
             "index": 1,
             "type": "normal",
             "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      }
-    ]
-  },
-  {
-    "id": "3c7cb7b7-2e78-444d-834f-93f3ff963f4d",
-    "title": "3-legs-a",
-    "folder_id": 3576202,
-    "updated_at": "2026-09-20T20:57:06.544Z",
-    "created_at": "2026-09-04T18:49:50.018Z",
-    "exercises": [
-      {
-        "index": 0,
-        "title": "Lying Leg Curl (Machine)",
-        "notes": null,
-        "exercise_template_id": "B8127AD1",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 105,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": 105,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 1,
-        "title": "Hack Squat (Machine)",
-        "notes": null,
-        "exercise_template_id": "1E42FD5F",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 70,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": 67.5,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 240
-      },
-      {
-        "index": 2,
-        "title": "Leg Extension (Machine)",
-        "notes": null,
-        "exercise_template_id": "75A4F6C4",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 135,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": 135,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 3,
-        "title": "Hip Adduction (Machine)",
-        "notes": null,
-        "exercise_template_id": "8BEBFED6",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 135,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 8,
-              "end": 10
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 4,
-        "title": "Hip Abduction (Machine)",
-        "notes": null,
-        "exercise_template_id": "F4B4C6EE",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 80,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 8,
-              "end": 10
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 5,
-        "title": "Stretching",
-        "notes": "L-sit",
-        "exercise_template_id": "527DA061",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": 63,
-            "custom_metric": null
-          }
-        ],
-        "rest_seconds": 0
-      }
-    ]
-  },
-  {
-    "id": "faa0dc44-b112-4452-8439-1222211f8330",
-    "title": "4-torso-a",
-    "folder_id": 3576202,
-    "updated_at": "2026-09-21T20:40:28.810Z",
-    "created_at": "2026-09-04T18:49:51.387Z",
-    "exercises": [
-      {
-        "index": 0,
-        "title": "Dragonfly (Advanced Tuck)",
-        "notes": null,
-        "exercise_template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 6,
-              "end": 10
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 1,
-        "title": "Chest Fly (Machine)",
-        "notes": null,
-        "exercise_template_id": "78683336",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 80,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": 75,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 2,
-        "title": "Seated Row (Machine)",
-        "notes": null,
-        "exercise_template_id": "1DF4A847",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 115,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": 115,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 3,
-        "title": "Lat Pulldown - Close Grip (Cable)",
-        "notes": null,
-        "exercise_template_id": "4E5257DE",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 90,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": 85,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 4,
-        "title": "Rear Delt Reverse Fly (Machine)",
-        "notes": "Iso-lateral",
-        "exercise_template_id": "D8281C62",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 50,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 5,
-        "title": "Nya Forearm Curls (Cable)",
-        "notes": null,
-        "exercise_template_id": "cd9e2a0a-bf35-4651-9698-ded8af9c4b7f",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 40,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 8,
-              "end": 12
-            }
-          }
-        ],
-        "rest_seconds": 180
-      }
-    ]
-  },
-  {
-    "id": "1c838f1e-29ab-4db0-be5b-3ff4ebcf240d",
-    "title": "5-arms-delts",
-    "folder_id": 3576202,
-    "updated_at": "2026-09-22T15:28:32.226Z",
-    "created_at": "2026-09-04T18:49:52.759Z",
-    "exercises": [
-      {
-        "index": 0,
-        "title": "Dragonfly (Advanced Tuck)",
-        "notes": null,
-        "exercise_template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 6,
-              "end": 10
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 1,
-        "title": "Lateral Raise (Machine)",
-        "notes": null,
-        "exercise_template_id": "D5D0354D",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 70,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": 70,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 2,
-        "title": "Preacher Curls (Machine Plates)",
-        "notes": null,
-        "exercise_template_id": "6b3be749-7b93-4a2c-929c-8f7fc95ca9e3",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 65,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": 60,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 3,
-        "title": "Hammer Curl (Dumbbell)",
-        "notes": null,
-        "exercise_template_id": "7E3BC8B6",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": 20,
             "reps": null,
             "distance_meters": null,
             "duration_seconds": null,
@@ -883,7 +332,7 @@
           {
             "index": 0,
             "type": "normal",
-            "weight_kg": 10,
+            "weight_kg": null,
             "reps": null,
             "distance_meters": null,
             "duration_seconds": null,
@@ -896,7 +345,52 @@
           {
             "index": 1,
             "type": "normal",
-            "weight_kg": 10,
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
+          }
+        ],
+        "rest_seconds": 180
+      }
+    ]
+  },
+  {
+    "id": "c19a21c6-ba4b-432a-9795-ab38e7294c1e",
+    "title": "3-pull-b",
+    "folder_id": 4069295,
+    "updated_at": "2026-11-13T15:58:21.661Z",
+    "created_at": "2026-11-10T22:17:17.227Z",
+    "exercises": [
+      {
+        "index": 0,
+        "title": "Pull Up",
+        "notes": null,
+        "exercise_template_id": "1B2B1E7C",
+        "superset_id": null,
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": null,
             "reps": null,
             "distance_meters": null,
             "duration_seconds": null,
@@ -910,38 +404,10 @@
         "rest_seconds": 180
       },
       {
-        "index": 5,
-        "title": "Dead Hang (False Grip)",
+        "index": 1,
+        "title": "Bent Over Row (Barbell)",
         "notes": null,
-        "exercise_template_id": "563d5f4e-3cea-4d9f-b330-91948c501cd8",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": 0,
-            "custom_metric": null
-          }
-        ],
-        "rest_seconds": 180
-      }
-    ]
-  },
-  {
-    "id": "855ab098-e12b-4e40-a006-f14bc89cd71a",
-    "title": "6-torso-b",
-    "folder_id": 3576202,
-    "updated_at": "2026-09-04T21:44:29.419Z",
-    "created_at": "2026-09-04T18:49:54.129Z",
-    "exercises": [
-      {
-        "index": 0,
-        "title": "Dragonfly (Advanced Tuck)",
-        "notes": null,
-        "exercise_template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
+        "exercise_template_id": "55E6546F",
         "superset_id": null,
         "sets": [
           {
@@ -953,15 +419,132 @@
             "duration_seconds": null,
             "custom_metric": null,
             "rep_range": {
-              "start": 6,
-              "end": 10
+              "start": 5,
+              "end": 8
+            }
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
             }
           }
         ],
         "rest_seconds": 180
       },
       {
-        "index": 1,
+        "index": 2,
+        "title": "Rear Delt Reverse Fly (Machine)",
+        "notes": "Iso-lateral",
+        "exercise_template_id": "D8281C62",
+        "superset_id": null,
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
+          }
+        ],
+        "rest_seconds": 180
+      },
+      {
+        "index": 3,
+        "title": "Hammer Preacher Curls (Machine Plates)",
+        "notes": null,
+        "exercise_template_id": "b4460625-4c5e-4be0-9a61-2c7e7686aa1d",
+        "superset_id": null,
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
+          }
+        ],
+        "rest_seconds": 180
+      },
+      {
+        "index": 4,
+        "title": "Nya Forearm Curls (Cable)",
+        "notes": null,
+        "exercise_template_id": "cd9e2a0a-bf35-4651-9698-ded8af9c4b7f",
+        "superset_id": null,
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 8,
+              "end": 12
+            }
+          }
+        ],
+        "rest_seconds": 180
+      }
+    ]
+  },
+  {
+    "id": "572ae58b-2529-474e-8c91-048bf713ddf3",
+    "title": "4-push-b",
+    "folder_id": 4069295,
+    "updated_at": "2026-11-10T22:17:18.850Z",
+    "created_at": "2026-11-10T22:17:18.850Z",
+    "exercises": [
+      {
+        "index": 0,
         "title": "Chest Fly (Machine)",
         "notes": null,
         "exercise_template_id": "78683336",
@@ -997,186 +580,10 @@
         "rest_seconds": 180
       },
       {
-        "index": 2,
-        "title": "Planche-Lean Push Up",
-        "notes": null,
-        "exercise_template_id": "30a77a2f-f2d6-4af3-af30-e10528f1702f",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 3,
-              "end": 6
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 3,
-              "end": 6
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 3,
-        "title": "Lat Pulldown - Close Grip (Cable)",
-        "notes": null,
-        "exercise_template_id": "4E5257DE",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 4,
-        "title": "Seated Row (Machine)",
-        "notes": null,
-        "exercise_template_id": "1DF4A847",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 5,
-        "title": "Rear Delt Reverse Fly (Machine)",
-        "notes": "Iso-lateral",
-        "exercise_template_id": "D8281C62",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      }
-    ]
-  },
-  {
-    "id": "8b787856-cb8e-4928-a512-d6f4b5a8a1d0",
-    "title": "7-legs-b",
-    "folder_id": 3576202,
-    "updated_at": "2026-09-04T22:02:40.908Z",
-    "created_at": "2026-09-04T18:49:55.504Z",
-    "exercises": [
-      {
-        "index": 0,
-        "title": "Lying Leg Curl (Machine)",
-        "notes": null,
-        "exercise_template_id": "B8127AD1",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
         "index": 1,
-        "title": "Romanian Deadlift (Barbell)",
-        "notes": null,
-        "exercise_template_id": "2B4B7310",
+        "title": "Push Up - Close Grip",
+        "notes": "Decline, deficit",
+        "exercise_template_id": "947DAC23",
         "superset_id": null,
         "sets": [
           {
@@ -1206,82 +613,10 @@
             }
           }
         ],
-        "rest_seconds": 240
+        "rest_seconds": 180
       },
       {
         "index": 2,
-        "title": "Leg Extension (Machine)",
-        "notes": null,
-        "exercise_template_id": "75A4F6C4",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 3,
-        "title": "Standing Calf Raise (Machine)",
-        "notes": null,
-        "exercise_template_id": "E05C2C38",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 8,
-              "end": 10
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 8,
-              "end": 10
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 4,
         "title": "Lateral Raise (Machine)",
         "notes": null,
         "exercise_template_id": "D5D0354D",
@@ -1299,15 +634,28 @@
               "start": 5,
               "end": 8
             }
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
           }
         ],
         "rest_seconds": 180
       },
       {
-        "index": 5,
-        "title": "Stretching",
-        "notes": "L-sit",
-        "exercise_template_id": "527DA061",
+        "index": 3,
+        "title": "Triceps Pushdown",
+        "notes": null,
+        "exercise_template_id": "93A552C6",
         "superset_id": null,
         "sets": [
           {
@@ -1316,11 +664,28 @@
             "weight_kg": null,
             "reps": null,
             "distance_meters": null,
-            "duration_seconds": 120,
-            "custom_metric": null
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
           }
         ],
-        "rest_seconds": 0
+        "rest_seconds": 180
       }
     ]
   }

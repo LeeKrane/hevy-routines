@@ -2,12 +2,12 @@
 
 Local mirror and editor for a Hevy workout split. Hevy (the app) is the
 source of truth: this repo pulls the current routines down, lets you read
-or hand-edit them as JSON, and can push brand-new routines back up. It
-never modifies or deletes anything that already exists in Hevy.
+or hand-edit them as JSON, and can push new or changed routines back up.
 
-The script only ever performs **GET** and **POST** requests — never PUT or
-DELETE. The Hevy API itself exposes no delete endpoints, so nothing this
-tool does (or could do) is destructive on the server side.
+The script performs **GET**, **POST** and **PUT** requests — never DELETE.
+PUT is only used by `update-routines`, and only on routines in the folder
+named by `routines.json`'s `folder_title`. Routines and folders outside
+that folder are never modified.
 
 Standard library only, no external dependencies.
 
@@ -29,6 +29,7 @@ environment variable instead.
 python3 hevy.py pull       # mirror the Hevy folder into routines.json/mapping.json/hevy/
 # edit in the Hevy app, then `pull` again -- or hand-edit routines.json directly
 python3 hevy.py create-routines --folder-id <id> --apply   # only for brand-new titles
+python3 hevy.py update-routines --title <title> --apply    # overwrite an existing managed routine
 python3 hevy.py readme     # re-render the split tables below from routines.json
 ```
 
@@ -82,6 +83,16 @@ otherwise. Without `--apply` it just prints the JSON bodies. With
 rest.
 
 ```
+python3 hevy.py update-routines [--title T ...] [--apply]
+```
+Builds the body for each `routines.json` entry (or only the given
+titles) and, with `--apply`, PUTs it over the routine with that entry's
+`hevy_id`. Before any PUT it fetches every target from Hevy and refuses
+(exit 1) if one is not in the `folder_title` folder. A PUT replaces the
+whole routine, so `pull` first and edit from the pulled state. Without
+`--apply` it just prints the JSON bodies.
+
+```
 python3 hevy.py create-exercise --title T --type TYPE --equipment EQ --muscle MG [--other M1,M2]
 ```
 Creates a custom exercise template.
@@ -103,108 +114,61 @@ Renders the split below from `routines.json`.
 ## Current split
 
 <!-- split:start -->
-### 1-pull
+### 1-pull-a
 
 Working sets: 9
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
-| 1 | Dragonfly (Advanced Tuck) | 1 | 6-10 | 180 s |
-| 2 | Lat Pulldown - Close Grip (Cable) | 2 | 5-8 | 180 s |
-| 3 | Seated Row (Machine) | 2 | 5-8 | 180 s |
-| 4 | Rear Delt Reverse Fly (Machine) | 1 | 5-8 | 180 s |
-| 5 | Shrug (Smith Machine) | 1 | 8-10 | 180 s |
-| 6 | Preacher Curls (Machine Plates) | 2 | 5-8 | 180 s |
-| 7 | Dead Hang (False Grip) | 1 | 60 s | 180 s |
+| 1 | Lat Pulldown (Cable) | 2 | 5-8 | 180 s |
+| 2 | Seated Row (Machine) | 2 | 5-8 | 180 s |
+| 3 | Rear Delt Reverse Fly (Machine) | 2 | 5-8 | 180 s |
+| 4 | Preacher Curls (Machine Plates) | 2 | 5-8 | 180 s |
+| 5 | Dead Hang (False Grip) | 1 | 60 s | 180 s |
 
-### 2-push
+### 2-push-a
 
 Working sets: 8
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
-| 1 | Dragonfly (Advanced Tuck) | 1 | 6-10 | 180 s |
-| 2 | Planche-Lean Push Up | 2 | 3-6 | 180 s |
+| 1 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
+| 2 | Push Up - Close Grip | 2 | 5-8 | 180 s |
 | 3 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
 | 4 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
-| 5 | Triceps Pushdown | 2 | 5-8 | 180 s |
-
-### 3-legs-a
-
-Working sets: 8
-
-| # | Exercise | Sets | Reps | Rest |
-| --- | --- | --- | --- | --- |
-| 1 | Lying Leg Curl (Machine) | 2 | 5-8 | 180 s |
-| 2 | Hack Squat (Machine) | 2 | 5-8 | 240 s |
-| 3 | Leg Extension (Machine) | 2 | 5-8 | 180 s |
-| 4 | Hip Adduction (Machine) | 1 | 8-10 | 180 s |
-| 5 | Hip Abduction (Machine) | 1 | 8-10 | 180 s |
-| 6 | Stretching | 1 | 63 s | 0 s |
-
-### 4-torso-a
-
-Working sets: 8
-
-| # | Exercise | Sets | Reps | Rest |
-| --- | --- | --- | --- | --- |
-| 1 | Dragonfly (Advanced Tuck) | 1 | 6-10 | 180 s |
-| 2 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
-| 3 | Seated Row (Machine) | 2 | 5-8 | 180 s |
-| 4 | Lat Pulldown - Close Grip (Cable) | 2 | 5-8 | 180 s |
-| 5 | Rear Delt Reverse Fly (Machine) | 1 | 5-8 | 180 s |
-| 6 | Nya Forearm Curls (Cable) | 1 | 8-12 | 180 s |
-
-### 5-arms-delts
-
-Working sets: 8
-
-| # | Exercise | Sets | Reps | Rest |
-| --- | --- | --- | --- | --- |
-| 1 | Dragonfly (Advanced Tuck) | 1 | 6-10 | 180 s |
-| 2 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
-| 3 | Preacher Curls (Machine Plates) | 2 | 5-8 | 180 s |
-| 4 | Hammer Curl (Dumbbell) | 1 | 5-8 | 180 s |
 | 5 | Overhead Triceps Extension (Cable) | 2 | 5-8 | 180 s |
-| 6 | Dead Hang (False Grip) | 1 | 0 s | 180 s |
 
-### 6-torso-b
-
-Working sets: 9
-
-| # | Exercise | Sets | Reps | Rest |
-| --- | --- | --- | --- | --- |
-| 1 | Dragonfly (Advanced Tuck) | 1 | 6-10 | 180 s |
-| 2 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
-| 3 | Planche-Lean Push Up | 2 | 3-6 | 180 s |
-| 4 | Lat Pulldown - Close Grip (Cable) | 2 | 5-8 | 180 s |
-| 5 | Seated Row (Machine) | 2 | 5-8 | 180 s |
-| 6 | Rear Delt Reverse Fly (Machine) | 1 | 5-8 | 180 s |
-
-### 7-legs-b
+### 3-pull-b
 
 Working sets: 9
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
-| 1 | Lying Leg Curl (Machine) | 2 | 5-8 | 180 s |
-| 2 | Romanian Deadlift (Barbell) | 2 | 5-8 | 240 s |
-| 3 | Leg Extension (Machine) | 2 | 5-8 | 180 s |
-| 4 | Standing Calf Raise (Machine) | 2 | 8-10 | 180 s |
-| 5 | Lateral Raise (Machine) | 1 | 5-8 | 180 s |
-| 6 | Stretching | 1 | 120 s | 0 s |
+| 1 | Pull Up | 2 | 5-8 | 180 s |
+| 2 | Bent Over Row (Barbell) | 2 | 5-8 | 180 s |
+| 3 | Rear Delt Reverse Fly (Machine) | 2 | 5-8 | 180 s |
+| 4 | Hammer Preacher Curls (Machine Plates) | 2 | 5-8 | 180 s |
+| 5 | Nya Forearm Curls (Cable) | 1 | 8-12 | 180 s |
+
+### 4-push-b
+
+Working sets: 8
+
+| # | Exercise | Sets | Reps | Rest |
+| --- | --- | --- | --- | --- |
+| 1 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
+| 2 | Push Up - Close Grip | 2 | 5-8 | 180 s |
+| 3 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
+| 4 | Triceps Pushdown | 2 | 5-8 | 180 s |
 
 ### Overview
 
 | Day | Routine | Working sets | Exercises |
 | --- | --- | --- | --- |
-| 1 | 1-pull | 9 | Dragonfly, Lat Pulldown, Seated Row, Rear Delt Reverse Fly, Shrug, Preacher Curls, Dead Hang |
-| 2 | 2-push | 8 | Dragonfly, Planche-Lean Push Up, Chest Fly, Lateral Raise, Triceps Pushdown |
-| 3 | 3-legs-a | 8 | Lying Leg Curl, Hack Squat, Leg Extension, Hip Adduction, Hip Abduction, Stretching |
-| 4 | 4-torso-a | 8 | Dragonfly, Chest Fly, Seated Row, Lat Pulldown, Rear Delt Reverse Fly, Nya Forearm Curls |
-| 5 | 5-arms-delts | 8 | Dragonfly, Lateral Raise, Preacher Curls, Hammer Curl, Overhead Triceps Extension, Dead Hang |
-| 6 | 6-torso-b | 9 | Dragonfly, Chest Fly, Planche-Lean Push Up, Lat Pulldown, Seated Row, Rear Delt Reverse Fly |
-| 7 | 7-legs-b | 9 | Lying Leg Curl, Romanian Deadlift, Leg Extension, Standing Calf Raise, Lateral Raise, Stretching |
+| 1 | 1-pull-a | 9 | Lat Pulldown, Seated Row, Rear Delt Reverse Fly, Preacher Curls, Dead Hang |
+| 2 | 2-push-a | 8 | Dragonfly, Push Up, Chest Fly, Lateral Raise, Overhead Triceps Extension |
+| 3 | 3-pull-b | 9 | Pull Up, Bent Over Row, Rear Delt Reverse Fly, Hammer Preacher Curls, Nya Forearm Curls |
+| 4 | 4-push-b | 8 | Chest Fly, Push Up, Lateral Raise, Triceps Pushdown |
 
-_Pulled from Hevy on 2026-09-23 UTC._
+_Pulled from Hevy on 2026-11-13 UTC._
 <!-- split:end -->
