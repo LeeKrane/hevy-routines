@@ -2,7 +2,7 @@
   "id": "c19a21c6-ba4b-432a-9795-ab38e7294c1e",
   "title": "3-pull-b",
   "folder_id": 4069295,
-  "updated_at": "2026-11-13T15:58:21.661Z",
+  "updated_at": "2026-11-14T15:02:13.354Z",
   "created_at": "2026-11-10T22:17:17.227Z",
   "exercises": [
     {
@@ -51,7 +51,7 @@
         {
           "index": 0,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 70,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -64,7 +64,7 @@
         {
           "index": 1,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 70,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -80,14 +80,14 @@
     {
       "index": 2,
       "title": "Rear Delt Reverse Fly (Machine)",
-      "notes": "Iso-lateral",
+      "notes": "Iso-lateral\nDie ROM bei der Maschine in Wilhelmsburg ist irgendwie fucking cursed",
       "exercise_template_id": "D8281C62",
       "superset_id": null,
       "sets": [
         {
           "index": 0,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 29.5,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -123,7 +123,7 @@
         {
           "index": 0,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 44.5,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -136,7 +136,7 @@
         {
           "index": 1,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 44.5,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,

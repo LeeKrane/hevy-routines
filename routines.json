@@ -162,7 +162,7 @@
             8
           ],
           "rest_seconds": 180,
-          "notes": "Iso-lateral"
+          "notes": "Iso-lateral\nDie ROM bei der Maschine in Wilhelmsburg ist irgendwie fucking cursed"
         },
         {
           "exercise": "Hammer Preacher Curls (Machine Plates)",
@@ -235,6 +235,17 @@
           "rep_range": [
             5,
             8
+          ],
+          "rest_seconds": 180
+        },
+        {
+          "exercise": "Dragonfly (Advanced Tuck)",
+          "template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
+          "kind": "reps",
+          "sets": 2,
+          "rep_range": [
+            6,
+            10
           ],
           "rest_seconds": 180
         }

@@ -160,6 +160,7 @@ Working sets: 8
 | 2 | Push Up - Close Grip | 2 | 5-8 | 180 s |
 | 3 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
 | 4 | Triceps Pushdown | 2 | 5-8 | 180 s |
+| 5 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
 
 ### Overview
 
@@ -168,7 +169,7 @@ Working sets: 8
 | 1 | 1-pull-a | 9 | Lat Pulldown, Seated Row, Rear Delt Reverse Fly, Preacher Curls, Dead Hang |
 | 2 | 2-push-a | 8 | Dragonfly, Push Up, Chest Fly, Lateral Raise, Overhead Triceps Extension |
 | 3 | 3-pull-b | 9 | Pull Up, Bent Over Row, Rear Delt Reverse Fly, Hammer Preacher Curls, Nya Forearm Curls |
-| 4 | 4-push-b | 8 | Chest Fly, Push Up, Lateral Raise, Triceps Pushdown |
+| 4 | 4-push-b | 8 | Chest Fly, Push Up, Lateral Raise, Triceps Pushdown, Dragonfly |
 
-_Pulled from Hevy on 2026-11-13 UTC._
+_Pulled from Hevy on 2026-11-15 UTC._
 <!-- split:end -->

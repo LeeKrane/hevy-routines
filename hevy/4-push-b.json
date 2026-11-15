@@ -2,7 +2,7 @@
   "id": "572ae58b-2529-474e-8c91-048bf713ddf3",
   "title": "4-push-b",
   "folder_id": 4069295,
-  "updated_at": "2026-11-10T22:17:18.850Z",
+  "updated_at": "2026-11-15T11:55:03.959Z",
   "created_at": "2026-11-10T22:17:18.850Z",
   "exercises": [
     {
@@ -144,6 +144,42 @@
           "rep_range": {
             "start": 5,
             "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 4,
+      "title": "Dragonfly (Advanced Tuck)",
+      "notes": null,
+      "exercise_template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 6,
+            "end": 10
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 6,
+            "end": 10
           }
         }
       ],

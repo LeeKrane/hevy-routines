@@ -2,7 +2,7 @@
   "id": "568bee7b-e91d-42f9-9837-440231d72237",
   "title": "2-push-a",
   "folder_id": 4069295,
-  "updated_at": "2026-11-10T22:17:15.582Z",
+  "updated_at": "2026-11-13T19:43:09.458Z",
   "created_at": "2026-11-10T22:17:15.582Z",
   "exercises": [
     {
@@ -87,7 +87,7 @@
         {
           "index": 0,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 70,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -100,7 +100,7 @@
         {
           "index": 1,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 70,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -123,7 +123,7 @@
         {
           "index": 0,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 70,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -136,7 +136,7 @@
         {
           "index": 1,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 70,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
