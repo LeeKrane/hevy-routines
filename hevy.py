@@ -643,6 +643,24 @@ def cmd_create_routines(args):
 # subcommand: update-routines
 # ---------------------------------------------------------------------------
 
+def keep_logged_values(body, live):
+    """Copies weight_kg and reps already set on Hevy into the PUT body, so an
+    update does not erase them. Exercises match by template id, in order;
+    sets match by index."""
+    pool = {}
+    for ex in live.get("exercises", []):
+        pool.setdefault(ex.get("exercise_template_id"), []).append(ex)
+    for ex in body["routine"]["exercises"]:
+        matches = pool.get(ex["exercise_template_id"])
+        if not matches:
+            continue
+        live_sets = matches.pop(0).get("sets", [])
+        for new_set, old_set in zip(ex["sets"], live_sets):
+            for key in ("weight_kg", "reps"):
+                if key in new_set and old_set.get(key) is not None:
+                    new_set[key] = old_set[key]
+
+
 def cmd_update_routines(args):
     spec = load_routines_spec()
     mapping = load_mapping()
@@ -683,7 +701,7 @@ def cmd_update_routines(args):
         sys.exit(f"No routine folder titled {folder_title!r} found on Hevy.")
 
     # Refuse up front if any target routine sits outside the managed folder.
-    for routine_entry, _ in bodies:
+    for routine_entry, body in bodies:
         hevy_id = routine_entry["hevy_id"]
         live = request("GET", f"/v1/routines/{hevy_id}", api_key).get("routine", {})
         if live.get("folder_id") != folder.get("id"):
@@ -691,6 +709,7 @@ def cmd_update_routines(args):
                 f"Refusing to update {routine_entry['title']!r} ({hevy_id}): "
                 f"it is not in folder {folder_title!r}."
             )
+        keep_logged_values(body, live)
 
     for routine_entry, body in bodies:
         request("PUT", f"/v1/routines/{routine_entry['hevy_id']}", api_key, json_body=body)

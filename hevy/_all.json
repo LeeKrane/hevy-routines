@@ -364,7 +364,7 @@
     "id": "c19a21c6-ba4b-432a-9795-ab38e7294c1e",
     "title": "3-pull-b",
     "folder_id": 4069295,
-    "updated_at": "2026-11-14T15:02:13.354Z",
+    "updated_at": "2026-11-15T11:56:24.918Z",
     "created_at": "2026-11-10T22:17:17.227Z",
     "exercises": [
       {
@@ -442,7 +442,7 @@
       {
         "index": 2,
         "title": "Rear Delt Reverse Fly (Machine)",
-        "notes": "Iso-lateral\nDie ROM bei der Maschine in Wilhelmsburg ist irgendwie fucking cursed",
+        "notes": "Iso-lateral",
         "exercise_template_id": "D8281C62",
         "superset_id": null,
         "sets": [
@@ -540,7 +540,7 @@
     "id": "572ae58b-2529-474e-8c91-048bf713ddf3",
     "title": "4-push-b",
     "folder_id": 4069295,
-    "updated_at": "2026-11-15T11:55:03.959Z",
+    "updated_at": "2026-11-15T11:56:26.312Z",
     "created_at": "2026-11-10T22:17:18.850Z",
     "exercises": [
       {
@@ -653,42 +653,6 @@
       },
       {
         "index": 3,
-        "title": "Triceps Pushdown",
-        "notes": null,
-        "exercise_template_id": "93A552C6",
-        "superset_id": null,
-        "sets": [
-          {
-            "index": 0,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          },
-          {
-            "index": 1,
-            "type": "normal",
-            "weight_kg": null,
-            "reps": null,
-            "distance_meters": null,
-            "duration_seconds": null,
-            "custom_metric": null,
-            "rep_range": {
-              "start": 5,
-              "end": 8
-            }
-          }
-        ],
-        "rest_seconds": 180
-      },
-      {
-        "index": 4,
         "title": "Dragonfly (Advanced Tuck)",
         "notes": null,
         "exercise_template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
@@ -718,6 +682,42 @@
             "rep_range": {
               "start": 6,
               "end": 10
+            }
+          }
+        ],
+        "rest_seconds": 180
+      },
+      {
+        "index": 4,
+        "title": "Triceps Pushdown",
+        "notes": null,
+        "exercise_template_id": "93A552C6",
+        "superset_id": null,
+        "sets": [
+          {
+            "index": 0,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
+            }
+          },
+          {
+            "index": 1,
+            "type": "normal",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 5,
+              "end": 8
             }
           }
         ],
