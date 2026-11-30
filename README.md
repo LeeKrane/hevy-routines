@@ -116,60 +116,63 @@ Renders the split below from `routines.json`.
 <!-- split:start -->
 ### 1-pull-a
 
-Working sets: 9
+Working sets: 8
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
 | 1 | Lat Pulldown (Cable) | 2 | 5-8 | 180 s |
 | 2 | Seated Row (Machine) | 2 | 5-8 | 180 s |
-| 3 | Rear Delt Reverse Fly (Machine) | 2 | 5-8 | 180 s |
-| 4 | Preacher Curls (Machine Plates) | 2 | 5-8 | 180 s |
-| 5 | Dead Hang (False Grip) | 1 | 60 s | 180 s |
+| 3 | Shrug (Machine) | 1 | 8-12 | 180 s |
+| 4 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
+| 5 | Preacher Curls (Machine Plates) | 2 | 5-8 | 180 s |
+| 6 | Weighted Dead Hang | 1 | 60 s | 180 s |
 
 ### 2-push-a
 
-Working sets: 8
+Working sets: 10
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
-| 1 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
-| 2 | Push Up - Close Grip | 2 | 5-8 | 180 s |
+| 1 | Planche-Lean Hold | 2 | 30 s | 180 s |
+| 2 | Incline Bench Press (Dumbbell) | 2 | 5-8 | 180 s |
 | 3 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
 | 4 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
-| 5 | Overhead Triceps Extension (Cable) | 2 | 5-8 | 180 s |
+| 5 | Overhead Triceps Extension (Cable) | 1 | 5-8 | 180 s |
+| 6 | Back Extension (Machine) | 1 | 8-12 | 180 s |
 
 ### 3-pull-b
 
-Working sets: 9
-
-| # | Exercise | Sets | Reps | Rest |
-| --- | --- | --- | --- | --- |
-| 1 | Pull Up | 2 | 5-8 | 180 s |
-| 2 | Bent Over Row (Barbell) | 2 | 5-8 | 180 s |
-| 3 | Rear Delt Reverse Fly (Machine) | 2 | 5-8 | 180 s |
-| 4 | Hammer Preacher Curls (Machine Plates) | 2 | 5-8 | 180 s |
-| 5 | Nya Forearm Curls (Cable) | 1 | 8-12 | 180 s |
-
-### 4-push-b
-
 Working sets: 8
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
-| 1 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
+| 1 | Pull Up (Weighted) | 2 | 5-8 | 180 s |
+| 2 | Bent Over Row (Barbell) | 2 | 5-8 | 180 s |
+| 3 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
+| 4 | Rear Delt Reverse Fly (Machine) | 2 | 5-8 | 180 s |
+| 5 | Nya Forearm Curls (Cable) | 1 | 8-12 | 180 s |
+| 6 | Weighted Dead Hang | 1 | 60 s | 180 s |
+
+### 4-push-b
+
+Working sets: 10
+
+| # | Exercise | Sets | Reps | Rest |
+| --- | --- | --- | --- | --- |
+| 1 | Planche-Lean Hold | 2 | 30 s | 180 s |
 | 2 | Push Up - Close Grip | 2 | 5-8 | 180 s |
-| 3 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
-| 4 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
+| 3 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
+| 4 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
 | 5 | Triceps Pushdown | 2 | 5-8 | 180 s |
 
 ### Overview
 
 | Day | Routine | Working sets | Exercises |
 | --- | --- | --- | --- |
-| 1 | 1-pull-a | 9 | Lat Pulldown, Seated Row, Rear Delt Reverse Fly, Preacher Curls, Dead Hang |
-| 2 | 2-push-a | 8 | Dragonfly, Push Up, Chest Fly, Lateral Raise, Overhead Triceps Extension |
-| 3 | 3-pull-b | 9 | Pull Up, Bent Over Row, Rear Delt Reverse Fly, Hammer Preacher Curls, Nya Forearm Curls |
-| 4 | 4-push-b | 8 | Chest Fly, Push Up, Lateral Raise, Dragonfly, Triceps Pushdown |
+| 1 | 1-pull-a | 8 | Lat Pulldown, Seated Row, Shrug, Dragonfly, Preacher Curls, Weighted Dead Hang |
+| 2 | 2-push-a | 10 | Planche-Lean Hold, Incline Bench Press, Chest Fly, Lateral Raise, Overhead Triceps Extension, Back Extension |
+| 3 | 3-pull-b | 8 | Pull Up, Bent Over Row, Dragonfly, Rear Delt Reverse Fly, Nya Forearm Curls, Weighted Dead Hang |
+| 4 | 4-push-b | 10 | Planche-Lean Hold, Push Up, Chest Fly, Lateral Raise, Triceps Pushdown |
 
-_Pulled from Hevy on 2026-11-15 UTC._
+_Pulled from Hevy on 2026-11-30 UTC._
 <!-- split:end -->

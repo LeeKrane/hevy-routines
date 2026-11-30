@@ -29,16 +29,26 @@
           "rest_seconds": 180
         },
         {
-          "exercise": "Rear Delt Reverse Fly (Machine)",
-          "template_id": "D8281C62",
+          "exercise": "Shrug (Machine)",
+          "template_id": "19A38071",
           "kind": "weight_reps",
+          "sets": 1,
+          "rep_range": [
+            8,
+            12
+          ],
+          "rest_seconds": 180
+        },
+        {
+          "exercise": "Dragonfly (Advanced Tuck)",
+          "template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
+          "kind": "reps",
           "sets": 2,
           "rep_range": [
-            5,
-            8
+            6,
+            10
           ],
-          "rest_seconds": 180,
-          "notes": "Iso-lateral"
+          "rest_seconds": 180
         },
         {
           "exercise": "Preacher Curls (Machine Plates)",
@@ -52,8 +62,8 @@
           "rest_seconds": 180
         },
         {
-          "exercise": "Dead Hang (False Grip)",
-          "template_id": "563d5f4e-3cea-4d9f-b330-91948c501cd8",
+          "exercise": "Weighted Dead Hang",
+          "template_id": "126b1037-136e-4562-b44d-1b2fb6c27d9c",
           "kind": "duration",
           "sets": 1,
           "duration_seconds": 60,
@@ -67,27 +77,23 @@
       "notes": "",
       "exercises": [
         {
-          "exercise": "Dragonfly (Advanced Tuck)",
-          "template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
-          "kind": "reps",
+          "exercise": "Planche-Lean Hold",
+          "template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
+          "kind": "duration",
           "sets": 2,
-          "rep_range": [
-            6,
-            10
-          ],
+          "duration_seconds": 30,
           "rest_seconds": 180
         },
         {
-          "exercise": "Push Up - Close Grip",
-          "template_id": "947DAC23",
-          "kind": "reps",
+          "exercise": "Incline Bench Press (Dumbbell)",
+          "template_id": "07B38369",
+          "kind": "weight_reps",
           "sets": 2,
           "rep_range": [
             5,
             8
           ],
-          "rest_seconds": 180,
-          "notes": "Decline, deficit"
+          "rest_seconds": 180
         },
         {
           "exercise": "Chest Fly (Machine)",
@@ -115,13 +121,24 @@
           "exercise": "Overhead Triceps Extension (Cable)",
           "template_id": "B5EFBF9C",
           "kind": "weight_reps",
-          "sets": 2,
+          "sets": 1,
           "rep_range": [
             5,
             8
           ],
           "rest_seconds": 180,
           "notes": "Iso-lateral, no attachment, deep (~45\u00b0)"
+        },
+        {
+          "exercise": "Back Extension (Machine)",
+          "template_id": "A05C064D",
+          "kind": "weight_reps",
+          "sets": 1,
+          "rep_range": [
+            8,
+            12
+          ],
+          "rest_seconds": 180
         }
       ]
     },
@@ -131,9 +148,9 @@
       "notes": "",
       "exercises": [
         {
-          "exercise": "Pull Up",
-          "template_id": "1B2B1E7C",
-          "kind": "reps",
+          "exercise": "Pull Up (Weighted)",
+          "template_id": "729237D1",
+          "kind": "weight_reps",
           "sets": 2,
           "rep_range": [
             5,
@@ -153,6 +170,17 @@
           "rest_seconds": 180
         },
         {
+          "exercise": "Dragonfly (Advanced Tuck)",
+          "template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
+          "kind": "reps",
+          "sets": 2,
+          "rep_range": [
+            6,
+            10
+          ],
+          "rest_seconds": 180
+        },
+        {
           "exercise": "Rear Delt Reverse Fly (Machine)",
           "template_id": "D8281C62",
           "kind": "weight_reps",
@@ -165,17 +193,6 @@
           "notes": "Iso-lateral"
         },
         {
-          "exercise": "Hammer Preacher Curls (Machine Plates)",
-          "template_id": "b4460625-4c5e-4be0-9a61-2c7e7686aa1d",
-          "kind": "weight_reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180
-        },
-        {
           "exercise": "Nya Forearm Curls (Cable)",
           "template_id": "cd9e2a0a-bf35-4651-9698-ded8af9c4b7f",
           "kind": "weight_reps",
@@ -185,6 +202,14 @@
             12
           ],
           "rest_seconds": 180
+        },
+        {
+          "exercise": "Weighted Dead Hang",
+          "template_id": "126b1037-136e-4562-b44d-1b2fb6c27d9c",
+          "kind": "duration",
+          "sets": 1,
+          "duration_seconds": 60,
+          "rest_seconds": 180
         }
       ]
     },
@@ -193,6 +218,25 @@
       "hevy_id": "572ae58b-2529-474e-8c91-048bf713ddf3",
       "notes": "",
       "exercises": [
+        {
+          "exercise": "Planche-Lean Hold",
+          "template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
+          "kind": "duration",
+          "sets": 2,
+          "duration_seconds": 30,
+          "rest_seconds": 180
+        },
+        {
+          "exercise": "Push Up - Close Grip",
+          "template_id": "947DAC23",
+          "kind": "reps",
+          "sets": 2,
+          "rep_range": [
+            5,
+            8
+          ],
+          "rest_seconds": 180
+        },
         {
           "exercise": "Chest Fly (Machine)",
           "template_id": "78683336",
@@ -205,18 +249,6 @@
           "rest_seconds": 180
         },
         {
-          "exercise": "Push Up - Close Grip",
-          "template_id": "947DAC23",
-          "kind": "reps",
-          "sets": 2,
-          "rep_range": [
-            5,
-            8
-          ],
-          "rest_seconds": 180,
-          "notes": "Decline, deficit"
-        },
-        {
           "exercise": "Lateral Raise (Machine)",
           "template_id": "D5D0354D",
           "kind": "weight_reps",
@@ -224,17 +256,6 @@
           "rep_range": [
             5,
             8
-          ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Dragonfly (Advanced Tuck)",
-          "template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
-          "kind": "reps",
-          "sets": 2,
-          "rep_range": [
-            6,
-            10
           ],
           "rest_seconds": 180
         },

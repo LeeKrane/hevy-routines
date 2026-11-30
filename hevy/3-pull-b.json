@@ -2,14 +2,14 @@
   "id": "c19a21c6-ba4b-432a-9795-ab38e7294c1e",
   "title": "3-pull-b",
   "folder_id": 4069295,
-  "updated_at": "2026-11-15T11:56:24.918Z",
+  "updated_at": "2026-11-30T04:34:54.023Z",
   "created_at": "2026-11-10T22:17:17.227Z",
   "exercises": [
     {
       "index": 0,
-      "title": "Pull Up",
+      "title": "Pull Up (Weighted)",
       "notes": null,
-      "exercise_template_id": "1B2B1E7C",
+      "exercise_template_id": "729237D1",
       "superset_id": null,
       "sets": [
         {
@@ -51,7 +51,7 @@
         {
           "index": 0,
           "type": "normal",
-          "weight_kg": 70,
+          "weight_kg": 80,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -64,7 +64,7 @@
         {
           "index": 1,
           "type": "normal",
-          "weight_kg": 70,
+          "weight_kg": 80,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -79,6 +79,42 @@
     },
     {
       "index": 2,
+      "title": "Dragonfly (Advanced Tuck)",
+      "notes": null,
+      "exercise_template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 6,
+            "end": 10
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 6,
+            "end": 10
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 3,
       "title": "Rear Delt Reverse Fly (Machine)",
       "notes": "Iso-lateral",
       "exercise_template_id": "D8281C62",
@@ -114,42 +150,6 @@
       "rest_seconds": 180
     },
     {
-      "index": 3,
-      "title": "Hammer Preacher Curls (Machine Plates)",
-      "notes": null,
-      "exercise_template_id": "b4460625-4c5e-4be0-9a61-2c7e7686aa1d",
-      "superset_id": null,
-      "sets": [
-        {
-          "index": 0,
-          "type": "normal",
-          "weight_kg": 44.5,
-          "reps": null,
-          "distance_meters": null,
-          "duration_seconds": null,
-          "custom_metric": null,
-          "rep_range": {
-            "start": 5,
-            "end": 8
-          }
-        },
-        {
-          "index": 1,
-          "type": "normal",
-          "weight_kg": 44.5,
-          "reps": null,
-          "distance_meters": null,
-          "duration_seconds": null,
-          "custom_metric": null,
-          "rep_range": {
-            "start": 5,
-            "end": 8
-          }
-        }
-      ],
-      "rest_seconds": 180
-    },
-    {
       "index": 4,
       "title": "Nya Forearm Curls (Cable)",
       "notes": null,
@@ -159,7 +159,7 @@
         {
           "index": 0,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 50,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -168,6 +168,25 @@
             "start": 8,
             "end": 12
           }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 5,
+      "title": "Weighted Dead Hang",
+      "notes": null,
+      "exercise_template_id": "126b1037-136e-4562-b44d-1b2fb6c27d9c",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 60,
+          "custom_metric": null
         }
       ],
       "rest_seconds": 180
