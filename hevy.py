@@ -246,6 +246,9 @@ def build_routine_entry(raw_routine, templates_by_id, old_search_by_name, old_no
         entry["template_id"] = ex.get("exercise_template_id")
         entry["kind"] = kind
         entry["sets"] = len(ex.get("sets", []))
+        set_type = ex["sets"][0].get("type") if ex.get("sets") else None
+        if set_type and set_type != "normal":
+            entry["set_type"] = set_type
         if kind == "duration":
             entry["duration_seconds"] = first_duration(ex)
         else:
@@ -530,10 +533,11 @@ def cmd_create_folder(args):
 
 def build_set(exercise):
     kind = exercise["kind"]
+    set_type = exercise.get("set_type", "normal")
     if kind == "weight_reps":
         start, end = exercise["rep_range"]
         return {
-            "type": "normal",
+            "type": set_type,
             "weight_kg": None,
             "reps": None,
             "rep_range": {"start": start, "end": end},
@@ -541,13 +545,13 @@ def build_set(exercise):
     if kind == "reps":
         start, end = exercise["rep_range"]
         return {
-            "type": "normal",
+            "type": set_type,
             "reps": None,
             "rep_range": {"start": start, "end": end},
         }
     if kind == "duration":
         return {
-            "type": "normal",
+            "type": set_type,
             "duration_seconds": exercise["duration_seconds"],
         }
     raise ValueError(f"unknown exercise kind: {kind!r}")
@@ -657,7 +661,7 @@ def keep_logged_values(body, live):
         live_sets = matches.pop(0).get("sets", [])
         for new_set, old_set in zip(ex["sets"], live_sets):
             for key in ("weight_kg", "reps"):
-                if key in new_set and old_set.get(key) is not None:
+                if old_set.get(key) is not None:
                     new_set[key] = old_set[key]
 
 

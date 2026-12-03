@@ -2,11 +2,34 @@
   "id": "572ae58b-2529-474e-8c91-048bf713ddf3",
   "title": "4-push-b",
   "folder_id": 4069295,
-  "updated_at": "2026-11-30T04:40:07.114Z",
+  "updated_at": "2026-12-03T22:54:58.109Z",
   "created_at": "2026-11-10T22:17:18.850Z",
   "exercises": [
     {
       "index": 0,
+      "title": "Front Raise (Dumbbell)",
+      "notes": null,
+      "exercise_template_id": "8293E554",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 8,
+            "end": 10
+          }
+        }
+      ],
+      "rest_seconds": 60
+    },
+    {
+      "index": 1,
       "title": "Planche-Lean Hold",
       "notes": null,
       "exercise_template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
@@ -18,7 +41,7 @@
           "weight_kg": null,
           "reps": null,
           "distance_meters": null,
-          "duration_seconds": 30,
+          "duration_seconds": 20,
           "custom_metric": null
         },
         {
@@ -27,14 +50,14 @@
           "weight_kg": null,
           "reps": null,
           "distance_meters": null,
-          "duration_seconds": 30,
+          "duration_seconds": 20,
           "custom_metric": null
         }
       ],
       "rest_seconds": 180
     },
     {
-      "index": 1,
+      "index": 2,
       "title": "Push Up - Close Grip",
       "notes": null,
       "exercise_template_id": "947DAC23",
@@ -70,7 +93,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 2,
+      "index": 3,
       "title": "Chest Fly (Machine)",
       "notes": null,
       "exercise_template_id": "78683336",
@@ -106,7 +129,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 3,
+      "index": 4,
       "title": "Lateral Raise (Machine)",
       "notes": null,
       "exercise_template_id": "D5D0354D",
@@ -142,7 +165,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 4,
+      "index": 5,
       "title": "Triceps Pushdown",
       "notes": null,
       "exercise_template_id": "93A552C6",

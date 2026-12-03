@@ -3,11 +3,30 @@
     "id": "670920e4-ed8f-4fb8-8ece-7a9b6b9465ad",
     "title": "1-pull-a",
     "folder_id": 4069295,
-    "updated_at": "2026-11-30T04:34:51.066Z",
+    "updated_at": "2026-12-03T22:54:53.667Z",
     "created_at": "2026-11-10T22:17:13.971Z",
     "exercises": [
       {
         "index": 0,
+        "title": "Dead Hang",
+        "notes": null,
+        "exercise_template_id": "B9380898",
+        "superset_id": null,
+        "sets": [
+          {
+            "index": 0,
+            "type": "warmup",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": 45,
+            "custom_metric": null
+          }
+        ],
+        "rest_seconds": 60
+      },
+      {
+        "index": 1,
         "title": "Lat Pulldown (Cable)",
         "notes": null,
         "exercise_template_id": "6A6C31A5",
@@ -29,7 +48,7 @@
           {
             "index": 1,
             "type": "normal",
-            "weight_kg": 85,
+            "weight_kg": 90,
             "reps": null,
             "distance_meters": null,
             "duration_seconds": null,
@@ -43,7 +62,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 1,
+        "index": 2,
         "title": "Seated Row (Machine)",
         "notes": null,
         "exercise_template_id": "1DF4A847",
@@ -79,7 +98,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 2,
+        "index": 3,
         "title": "Shrug (Machine)",
         "notes": null,
         "exercise_template_id": "19A38071",
@@ -102,7 +121,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 3,
+        "index": 4,
         "title": "Dragonfly (Advanced Tuck)",
         "notes": null,
         "exercise_template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
@@ -138,7 +157,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 4,
+        "index": 5,
         "title": "Preacher Curls (Machine Plates)",
         "notes": null,
         "exercise_template_id": "6b3be749-7b93-4a2c-929c-8f7fc95ca9e3",
@@ -174,7 +193,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 5,
+        "index": 6,
         "title": "Weighted Dead Hang",
         "notes": null,
         "exercise_template_id": "126b1037-136e-4562-b44d-1b2fb6c27d9c",
@@ -183,10 +202,10 @@
           {
             "index": 0,
             "type": "normal",
-            "weight_kg": null,
+            "weight_kg": 50,
             "reps": null,
             "distance_meters": null,
-            "duration_seconds": 60,
+            "duration_seconds": 36,
             "custom_metric": null
           }
         ],
@@ -198,11 +217,34 @@
     "id": "568bee7b-e91d-42f9-9837-440231d72237",
     "title": "2-push-a",
     "folder_id": 4069295,
-    "updated_at": "2026-11-30T04:40:05.618Z",
+    "updated_at": "2026-12-03T22:54:55.150Z",
     "created_at": "2026-11-10T22:17:15.582Z",
     "exercises": [
       {
         "index": 0,
+        "title": "Front Raise (Dumbbell)",
+        "notes": null,
+        "exercise_template_id": "8293E554",
+        "superset_id": null,
+        "sets": [
+          {
+            "index": 0,
+            "type": "warmup",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 8,
+              "end": 10
+            }
+          }
+        ],
+        "rest_seconds": 60
+      },
+      {
+        "index": 1,
         "title": "Planche-Lean Hold",
         "notes": null,
         "exercise_template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
@@ -230,7 +272,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 1,
+        "index": 2,
         "title": "Incline Bench Press (Dumbbell)",
         "notes": null,
         "exercise_template_id": "07B38369",
@@ -266,7 +308,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 2,
+        "index": 3,
         "title": "Chest Fly (Machine)",
         "notes": null,
         "exercise_template_id": "78683336",
@@ -302,7 +344,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 3,
+        "index": 4,
         "title": "Lateral Raise (Machine)",
         "notes": null,
         "exercise_template_id": "D5D0354D",
@@ -338,7 +380,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 4,
+        "index": 5,
         "title": "Overhead Triceps Extension (Cable)",
         "notes": "Iso-lateral, no attachment, deep (~45\u00b0)",
         "exercise_template_id": "B5EFBF9C",
@@ -361,7 +403,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 5,
+        "index": 6,
         "title": "Back Extension (Machine)",
         "notes": null,
         "exercise_template_id": "A05C064D",
@@ -389,11 +431,30 @@
     "id": "c19a21c6-ba4b-432a-9795-ab38e7294c1e",
     "title": "3-pull-b",
     "folder_id": 4069295,
-    "updated_at": "2026-11-30T04:34:54.023Z",
+    "updated_at": "2026-12-03T22:54:56.629Z",
     "created_at": "2026-11-10T22:17:17.227Z",
     "exercises": [
       {
         "index": 0,
+        "title": "Dead Hang",
+        "notes": null,
+        "exercise_template_id": "B9380898",
+        "superset_id": null,
+        "sets": [
+          {
+            "index": 0,
+            "type": "warmup",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": 45,
+            "custom_metric": null
+          }
+        ],
+        "rest_seconds": 60
+      },
+      {
+        "index": 1,
         "title": "Pull Up (Weighted)",
         "notes": null,
         "exercise_template_id": "729237D1",
@@ -402,7 +463,7 @@
           {
             "index": 0,
             "type": "normal",
-            "weight_kg": null,
+            "weight_kg": 15,
             "reps": null,
             "distance_meters": null,
             "duration_seconds": null,
@@ -415,7 +476,7 @@
           {
             "index": 1,
             "type": "normal",
-            "weight_kg": null,
+            "weight_kg": 15,
             "reps": null,
             "distance_meters": null,
             "duration_seconds": null,
@@ -429,7 +490,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 1,
+        "index": 2,
         "title": "Bent Over Row (Barbell)",
         "notes": null,
         "exercise_template_id": "55E6546F",
@@ -465,7 +526,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 2,
+        "index": 3,
         "title": "Dragonfly (Advanced Tuck)",
         "notes": null,
         "exercise_template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
@@ -501,16 +562,16 @@
         "rest_seconds": 180
       },
       {
-        "index": 3,
+        "index": 4,
         "title": "Rear Delt Reverse Fly (Machine)",
-        "notes": "Iso-lateral",
+        "notes": "Iso-lateral\nLRLR",
         "exercise_template_id": "D8281C62",
         "superset_id": null,
         "sets": [
           {
             "index": 0,
             "type": "normal",
-            "weight_kg": 29.5,
+            "weight_kg": 50,
             "reps": null,
             "distance_meters": null,
             "duration_seconds": null,
@@ -523,7 +584,7 @@
           {
             "index": 1,
             "type": "normal",
-            "weight_kg": null,
+            "weight_kg": 50,
             "reps": null,
             "distance_meters": null,
             "duration_seconds": null,
@@ -537,7 +598,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 4,
+        "index": 5,
         "title": "Nya Forearm Curls (Cable)",
         "notes": null,
         "exercise_template_id": "cd9e2a0a-bf35-4651-9698-ded8af9c4b7f",
@@ -560,7 +621,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 5,
+        "index": 6,
         "title": "Weighted Dead Hang",
         "notes": null,
         "exercise_template_id": "126b1037-136e-4562-b44d-1b2fb6c27d9c",
@@ -572,7 +633,7 @@
             "weight_kg": null,
             "reps": null,
             "distance_meters": null,
-            "duration_seconds": 60,
+            "duration_seconds": 47,
             "custom_metric": null
           }
         ],
@@ -584,11 +645,34 @@
     "id": "572ae58b-2529-474e-8c91-048bf713ddf3",
     "title": "4-push-b",
     "folder_id": 4069295,
-    "updated_at": "2026-11-30T04:40:07.114Z",
+    "updated_at": "2026-12-03T22:54:58.109Z",
     "created_at": "2026-11-10T22:17:18.850Z",
     "exercises": [
       {
         "index": 0,
+        "title": "Front Raise (Dumbbell)",
+        "notes": null,
+        "exercise_template_id": "8293E554",
+        "superset_id": null,
+        "sets": [
+          {
+            "index": 0,
+            "type": "warmup",
+            "weight_kg": null,
+            "reps": null,
+            "distance_meters": null,
+            "duration_seconds": null,
+            "custom_metric": null,
+            "rep_range": {
+              "start": 8,
+              "end": 10
+            }
+          }
+        ],
+        "rest_seconds": 60
+      },
+      {
+        "index": 1,
         "title": "Planche-Lean Hold",
         "notes": null,
         "exercise_template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
@@ -600,7 +684,7 @@
             "weight_kg": null,
             "reps": null,
             "distance_meters": null,
-            "duration_seconds": 30,
+            "duration_seconds": 20,
             "custom_metric": null
           },
           {
@@ -609,14 +693,14 @@
             "weight_kg": null,
             "reps": null,
             "distance_meters": null,
-            "duration_seconds": 30,
+            "duration_seconds": 20,
             "custom_metric": null
           }
         ],
         "rest_seconds": 180
       },
       {
-        "index": 1,
+        "index": 2,
         "title": "Push Up - Close Grip",
         "notes": null,
         "exercise_template_id": "947DAC23",
@@ -652,7 +736,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 2,
+        "index": 3,
         "title": "Chest Fly (Machine)",
         "notes": null,
         "exercise_template_id": "78683336",
@@ -688,7 +772,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 3,
+        "index": 4,
         "title": "Lateral Raise (Machine)",
         "notes": null,
         "exercise_template_id": "D5D0354D",
@@ -724,7 +808,7 @@
         "rest_seconds": 180
       },
       {
-        "index": 4,
+        "index": 5,
         "title": "Triceps Pushdown",
         "notes": null,
         "exercise_template_id": "93A552C6",

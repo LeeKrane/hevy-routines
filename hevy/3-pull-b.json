@@ -2,11 +2,30 @@
   "id": "c19a21c6-ba4b-432a-9795-ab38e7294c1e",
   "title": "3-pull-b",
   "folder_id": 4069295,
-  "updated_at": "2026-11-30T04:34:54.023Z",
+  "updated_at": "2026-12-03T22:54:56.629Z",
   "created_at": "2026-11-10T22:17:17.227Z",
   "exercises": [
     {
       "index": 0,
+      "title": "Dead Hang",
+      "notes": null,
+      "exercise_template_id": "B9380898",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 45,
+          "custom_metric": null
+        }
+      ],
+      "rest_seconds": 60
+    },
+    {
+      "index": 1,
       "title": "Pull Up (Weighted)",
       "notes": null,
       "exercise_template_id": "729237D1",
@@ -15,7 +34,7 @@
         {
           "index": 0,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 15,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -28,7 +47,7 @@
         {
           "index": 1,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 15,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -42,7 +61,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 1,
+      "index": 2,
       "title": "Bent Over Row (Barbell)",
       "notes": null,
       "exercise_template_id": "55E6546F",
@@ -78,7 +97,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 2,
+      "index": 3,
       "title": "Dragonfly (Advanced Tuck)",
       "notes": null,
       "exercise_template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
@@ -114,16 +133,16 @@
       "rest_seconds": 180
     },
     {
-      "index": 3,
+      "index": 4,
       "title": "Rear Delt Reverse Fly (Machine)",
-      "notes": "Iso-lateral",
+      "notes": "Iso-lateral\nLRLR",
       "exercise_template_id": "D8281C62",
       "superset_id": null,
       "sets": [
         {
           "index": 0,
           "type": "normal",
-          "weight_kg": 29.5,
+          "weight_kg": 50,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -136,7 +155,7 @@
         {
           "index": 1,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 50,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -150,7 +169,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 4,
+      "index": 5,
       "title": "Nya Forearm Curls (Cable)",
       "notes": null,
       "exercise_template_id": "cd9e2a0a-bf35-4651-9698-ded8af9c4b7f",
@@ -173,7 +192,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 5,
+      "index": 6,
       "title": "Weighted Dead Hang",
       "notes": null,
       "exercise_template_id": "126b1037-136e-4562-b44d-1b2fb6c27d9c",
@@ -185,7 +204,7 @@
           "weight_kg": null,
           "reps": null,
           "distance_meters": null,
-          "duration_seconds": 60,
+          "duration_seconds": 47,
           "custom_metric": null
         }
       ],

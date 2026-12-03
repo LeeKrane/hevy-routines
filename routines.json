@@ -7,6 +7,15 @@
       "notes": "",
       "exercises": [
         {
+          "exercise": "Dead Hang",
+          "template_id": "B9380898",
+          "kind": "duration",
+          "sets": 1,
+          "set_type": "warmup",
+          "duration_seconds": 45,
+          "rest_seconds": 60
+        },
+        {
           "exercise": "Lat Pulldown (Cable)",
           "template_id": "6A6C31A5",
           "kind": "weight_reps",
@@ -66,7 +75,7 @@
           "template_id": "126b1037-136e-4562-b44d-1b2fb6c27d9c",
           "kind": "duration",
           "sets": 1,
-          "duration_seconds": 60,
+          "duration_seconds": 36,
           "rest_seconds": 180
         }
       ]
@@ -76,6 +85,18 @@
       "hevy_id": "568bee7b-e91d-42f9-9837-440231d72237",
       "notes": "",
       "exercises": [
+        {
+          "exercise": "Front Raise (Dumbbell)",
+          "template_id": "8293E554",
+          "kind": "weight_reps",
+          "sets": 1,
+          "set_type": "warmup",
+          "rep_range": [
+            8,
+            10
+          ],
+          "rest_seconds": 60
+        },
         {
           "exercise": "Planche-Lean Hold",
           "template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
@@ -148,6 +169,15 @@
       "notes": "",
       "exercises": [
         {
+          "exercise": "Dead Hang",
+          "template_id": "B9380898",
+          "kind": "duration",
+          "sets": 1,
+          "set_type": "warmup",
+          "duration_seconds": 45,
+          "rest_seconds": 60
+        },
+        {
           "exercise": "Pull Up (Weighted)",
           "template_id": "729237D1",
           "kind": "weight_reps",
@@ -190,7 +220,7 @@
             8
           ],
           "rest_seconds": 180,
-          "notes": "Iso-lateral"
+          "notes": "Iso-lateral\nLRLR"
         },
         {
           "exercise": "Nya Forearm Curls (Cable)",
@@ -208,7 +238,7 @@
           "template_id": "126b1037-136e-4562-b44d-1b2fb6c27d9c",
           "kind": "duration",
           "sets": 1,
-          "duration_seconds": 60,
+          "duration_seconds": 47,
           "rest_seconds": 180
         }
       ]
@@ -219,11 +249,23 @@
       "notes": "",
       "exercises": [
         {
+          "exercise": "Front Raise (Dumbbell)",
+          "template_id": "8293E554",
+          "kind": "weight_reps",
+          "sets": 1,
+          "set_type": "warmup",
+          "rep_range": [
+            8,
+            10
+          ],
+          "rest_seconds": 60
+        },
+        {
           "exercise": "Planche-Lean Hold",
           "template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
           "kind": "duration",
           "sets": 2,
-          "duration_seconds": 30,
+          "duration_seconds": 20,
           "rest_seconds": 180
         },
         {

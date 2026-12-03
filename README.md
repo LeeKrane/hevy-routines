@@ -116,63 +116,67 @@ Renders the split below from `routines.json`.
 <!-- split:start -->
 ### 1-pull-a
 
-Working sets: 8
+Working sets: 9
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
-| 1 | Lat Pulldown (Cable) | 2 | 5-8 | 180 s |
-| 2 | Seated Row (Machine) | 2 | 5-8 | 180 s |
-| 3 | Shrug (Machine) | 1 | 8-12 | 180 s |
-| 4 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
-| 5 | Preacher Curls (Machine Plates) | 2 | 5-8 | 180 s |
-| 6 | Weighted Dead Hang | 1 | 60 s | 180 s |
+| 1 | Dead Hang | 1 | 45 s | 60 s |
+| 2 | Lat Pulldown (Cable) | 2 | 5-8 | 180 s |
+| 3 | Seated Row (Machine) | 2 | 5-8 | 180 s |
+| 4 | Shrug (Machine) | 1 | 8-12 | 180 s |
+| 5 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
+| 6 | Preacher Curls (Machine Plates) | 2 | 5-8 | 180 s |
+| 7 | Weighted Dead Hang | 1 | 36 s | 180 s |
 
 ### 2-push-a
 
-Working sets: 10
+Working sets: 11
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
-| 1 | Planche-Lean Hold | 2 | 30 s | 180 s |
-| 2 | Incline Bench Press (Dumbbell) | 2 | 5-8 | 180 s |
-| 3 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
-| 4 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
-| 5 | Overhead Triceps Extension (Cable) | 1 | 5-8 | 180 s |
-| 6 | Back Extension (Machine) | 1 | 8-12 | 180 s |
+| 1 | Front Raise (Dumbbell) | 1 | 8-10 | 60 s |
+| 2 | Planche-Lean Hold | 2 | 30 s | 180 s |
+| 3 | Incline Bench Press (Dumbbell) | 2 | 5-8 | 180 s |
+| 4 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
+| 5 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
+| 6 | Overhead Triceps Extension (Cable) | 1 | 5-8 | 180 s |
+| 7 | Back Extension (Machine) | 1 | 8-12 | 180 s |
 
 ### 3-pull-b
 
-Working sets: 8
+Working sets: 9
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
-| 1 | Pull Up (Weighted) | 2 | 5-8 | 180 s |
-| 2 | Bent Over Row (Barbell) | 2 | 5-8 | 180 s |
-| 3 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
-| 4 | Rear Delt Reverse Fly (Machine) | 2 | 5-8 | 180 s |
-| 5 | Nya Forearm Curls (Cable) | 1 | 8-12 | 180 s |
-| 6 | Weighted Dead Hang | 1 | 60 s | 180 s |
+| 1 | Dead Hang | 1 | 45 s | 60 s |
+| 2 | Pull Up (Weighted) | 2 | 5-8 | 180 s |
+| 3 | Bent Over Row (Barbell) | 2 | 5-8 | 180 s |
+| 4 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
+| 5 | Rear Delt Reverse Fly (Machine) | 2 | 5-8 | 180 s |
+| 6 | Nya Forearm Curls (Cable) | 1 | 8-12 | 180 s |
+| 7 | Weighted Dead Hang | 1 | 47 s | 180 s |
 
 ### 4-push-b
 
-Working sets: 10
+Working sets: 11
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
-| 1 | Planche-Lean Hold | 2 | 30 s | 180 s |
-| 2 | Push Up - Close Grip | 2 | 5-8 | 180 s |
-| 3 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
-| 4 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
-| 5 | Triceps Pushdown | 2 | 5-8 | 180 s |
+| 1 | Front Raise (Dumbbell) | 1 | 8-10 | 60 s |
+| 2 | Planche-Lean Hold | 2 | 20 s | 180 s |
+| 3 | Push Up - Close Grip | 2 | 5-8 | 180 s |
+| 4 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
+| 5 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
+| 6 | Triceps Pushdown | 2 | 5-8 | 180 s |
 
 ### Overview
 
 | Day | Routine | Working sets | Exercises |
 | --- | --- | --- | --- |
-| 1 | 1-pull-a | 8 | Lat Pulldown, Seated Row, Shrug, Dragonfly, Preacher Curls, Weighted Dead Hang |
-| 2 | 2-push-a | 10 | Planche-Lean Hold, Incline Bench Press, Chest Fly, Lateral Raise, Overhead Triceps Extension, Back Extension |
-| 3 | 3-pull-b | 8 | Pull Up, Bent Over Row, Dragonfly, Rear Delt Reverse Fly, Nya Forearm Curls, Weighted Dead Hang |
-| 4 | 4-push-b | 10 | Planche-Lean Hold, Push Up, Chest Fly, Lateral Raise, Triceps Pushdown |
+| 1 | 1-pull-a | 9 | Dead Hang, Lat Pulldown, Seated Row, Shrug, Dragonfly, Preacher Curls, Weighted Dead Hang |
+| 2 | 2-push-a | 11 | Front Raise, Planche-Lean Hold, Incline Bench Press, Chest Fly, Lateral Raise, Overhead Triceps Extension, Back Extension |
+| 3 | 3-pull-b | 9 | Dead Hang, Pull Up, Bent Over Row, Dragonfly, Rear Delt Reverse Fly, Nya Forearm Curls, Weighted Dead Hang |
+| 4 | 4-push-b | 11 | Front Raise, Planche-Lean Hold, Push Up, Chest Fly, Lateral Raise, Triceps Pushdown |
 
-_Pulled from Hevy on 2026-11-30 UTC._
+_Pulled from Hevy on 2026-12-03 UTC._
 <!-- split:end -->
