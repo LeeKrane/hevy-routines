@@ -2,11 +2,34 @@
   "id": "572ae58b-2529-474e-8c91-048bf713ddf3",
   "title": "4-push-b",
   "folder_id": 4069295,
-  "updated_at": "2026-12-03T22:54:58.109Z",
+  "updated_at": "2026-12-03T23:04:52.877Z",
   "created_at": "2026-11-10T22:17:18.850Z",
   "exercises": [
     {
       "index": 0,
+      "title": "Ankle Circles",
+      "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+      "exercise_template_id": "cd46592b-323d-4ce2-a303-cad205d79f6c",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 10,
+            "end": 10
+          }
+        }
+      ],
+      "rest_seconds": 30
+    },
+    {
+      "index": 1,
       "title": "Front Raise (Dumbbell)",
       "notes": null,
       "exercise_template_id": "8293E554",
@@ -29,7 +52,7 @@
       "rest_seconds": 60
     },
     {
-      "index": 1,
+      "index": 2,
       "title": "Planche-Lean Hold",
       "notes": null,
       "exercise_template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
@@ -57,7 +80,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 2,
+      "index": 3,
       "title": "Push Up - Close Grip",
       "notes": null,
       "exercise_template_id": "947DAC23",
@@ -93,7 +116,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 3,
+      "index": 4,
       "title": "Chest Fly (Machine)",
       "notes": null,
       "exercise_template_id": "78683336",
@@ -129,7 +152,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 4,
+      "index": 5,
       "title": "Lateral Raise (Machine)",
       "notes": null,
       "exercise_template_id": "D5D0354D",
@@ -165,7 +188,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 5,
+      "index": 6,
       "title": "Triceps Pushdown",
       "notes": null,
       "exercise_template_id": "93A552C6",

@@ -2,11 +2,34 @@
   "id": "670920e4-ed8f-4fb8-8ece-7a9b6b9465ad",
   "title": "1-pull-a",
   "folder_id": 4069295,
-  "updated_at": "2026-12-03T22:54:53.667Z",
+  "updated_at": "2026-12-03T23:04:48.517Z",
   "created_at": "2026-11-10T22:17:13.971Z",
   "exercises": [
     {
       "index": 0,
+      "title": "Ankle Circles",
+      "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+      "exercise_template_id": "cd46592b-323d-4ce2-a303-cad205d79f6c",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 10,
+            "end": 10
+          }
+        }
+      ],
+      "rest_seconds": 30
+    },
+    {
+      "index": 1,
       "title": "Dead Hang",
       "notes": null,
       "exercise_template_id": "B9380898",
@@ -25,7 +48,7 @@
       "rest_seconds": 60
     },
     {
-      "index": 1,
+      "index": 2,
       "title": "Lat Pulldown (Cable)",
       "notes": null,
       "exercise_template_id": "6A6C31A5",
@@ -61,7 +84,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 2,
+      "index": 3,
       "title": "Seated Row (Machine)",
       "notes": null,
       "exercise_template_id": "1DF4A847",
@@ -97,7 +120,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 3,
+      "index": 4,
       "title": "Shrug (Machine)",
       "notes": null,
       "exercise_template_id": "19A38071",
@@ -120,7 +143,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 4,
+      "index": 5,
       "title": "Dragonfly (Advanced Tuck)",
       "notes": null,
       "exercise_template_id": "81ac0e6b-a7b8-44f6-b746-7ba4cc30d2e3",
@@ -156,7 +179,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 5,
+      "index": 6,
       "title": "Preacher Curls (Machine Plates)",
       "notes": null,
       "exercise_template_id": "6b3be749-7b93-4a2c-929c-8f7fc95ca9e3",
@@ -192,7 +215,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 6,
+      "index": 7,
       "title": "Weighted Dead Hang",
       "notes": null,
       "exercise_template_id": "126b1037-136e-4562-b44d-1b2fb6c27d9c",
@@ -209,6 +232,34 @@
         }
       ],
       "rest_seconds": 180
+    },
+    {
+      "index": 8,
+      "title": "Wall Sit Toe Hold",
+      "notes": "(For ankle injury) Back on wall, hips higher than knees (shallow squat, not 90\u00b0), heels off the floor, weight on your toes and forefoot. Hold, stay at or below 3/10 pain.",
+      "exercise_template_id": "6a972fe4-65f5-464a-961e-0daf23e2349d",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 40,
+          "custom_metric": null
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 40,
+          "custom_metric": null
+        }
+      ],
+      "rest_seconds": 60
     }
   ]
 }

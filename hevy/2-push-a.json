@@ -2,11 +2,34 @@
   "id": "568bee7b-e91d-42f9-9837-440231d72237",
   "title": "2-push-a",
   "folder_id": 4069295,
-  "updated_at": "2026-12-03T22:54:55.150Z",
+  "updated_at": "2026-12-03T23:04:49.901Z",
   "created_at": "2026-11-10T22:17:15.582Z",
   "exercises": [
     {
       "index": 0,
+      "title": "Ankle Circles",
+      "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+      "exercise_template_id": "cd46592b-323d-4ce2-a303-cad205d79f6c",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 10,
+            "end": 10
+          }
+        }
+      ],
+      "rest_seconds": 30
+    },
+    {
+      "index": 1,
       "title": "Front Raise (Dumbbell)",
       "notes": null,
       "exercise_template_id": "8293E554",
@@ -29,7 +52,7 @@
       "rest_seconds": 60
     },
     {
-      "index": 1,
+      "index": 2,
       "title": "Planche-Lean Hold",
       "notes": null,
       "exercise_template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
@@ -57,7 +80,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 2,
+      "index": 3,
       "title": "Incline Bench Press (Dumbbell)",
       "notes": null,
       "exercise_template_id": "07B38369",
@@ -93,7 +116,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 3,
+      "index": 4,
       "title": "Chest Fly (Machine)",
       "notes": null,
       "exercise_template_id": "78683336",
@@ -129,7 +152,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 4,
+      "index": 5,
       "title": "Lateral Raise (Machine)",
       "notes": null,
       "exercise_template_id": "D5D0354D",
@@ -165,7 +188,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 5,
+      "index": 6,
       "title": "Overhead Triceps Extension (Cable)",
       "notes": "Iso-lateral, no attachment, deep (~45\u00b0)",
       "exercise_template_id": "B5EFBF9C",
@@ -188,7 +211,7 @@
       "rest_seconds": 180
     },
     {
-      "index": 6,
+      "index": 7,
       "title": "Back Extension (Machine)",
       "notes": null,
       "exercise_template_id": "A05C064D",
