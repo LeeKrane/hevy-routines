@@ -238,6 +238,8 @@ def build_routine_entry(raw_routine, templates_by_id, old_search_by_name, old_no
             name = ex.get("title") or ex.get("exercise_template_id")
 
         kind = exercise_kind(ex, templates_by_id)
+        raw_sets = ex.get("sets", [])
+        work = {"sets": [s for s in raw_sets if s.get("type") != "warmup"] or raw_sets}
 
         entry = {"exercise": name}
         search = old_search_by_name.get(name)
@@ -245,18 +247,21 @@ def build_routine_entry(raw_routine, templates_by_id, old_search_by_name, old_no
             entry["search"] = search
         entry["template_id"] = ex.get("exercise_template_id")
         entry["kind"] = kind
-        entry["sets"] = len(ex.get("sets", []))
-        set_type = ex["sets"][0].get("type") if ex.get("sets") else None
+        entry["sets"] = len(work["sets"])
+        set_type = work["sets"][0].get("type") if work["sets"] else None
         if set_type and set_type != "normal":
             entry["set_type"] = set_type
         if kind == "duration":
-            entry["duration_seconds"] = first_duration(ex)
+            entry["duration_seconds"] = first_duration(work)
         else:
-            entry["rep_range"] = first_rep_range(ex)
+            entry["rep_range"] = first_rep_range(work)
         entry["rest_seconds"] = ex.get("rest_seconds")
         notes = ex.get("notes")
         if notes:
             entry["notes"] = notes
+        entry["set_list"] = [
+            {k: v for k, v in s.items() if v is not None and k != "index"} for s in raw_sets
+        ]
         exercises_out.append(entry)
 
     return {
@@ -561,14 +566,24 @@ def build_routine_body(routine_entry, folder_id, mapping):
     exercises_body = []
     for exercise in routine_entry["exercises"]:
         template_id = exercise.get("template_id") or mapping.get(exercise["exercise"])
-        set_body = build_set(exercise)
+        if "set_list" in exercise:
+            sets = [dict(s) for s in exercise["set_list"]]
+            work = [s for s in sets if s.get("type") != "warmup"] or sets
+            if len(work) != exercise["sets"]:
+                sys.exit(
+                    f"{routine_entry['title']}/{exercise['exercise']}: sets={exercise['sets']} "
+                    f"but set_list has {len(work)} working sets. Edit set_list."
+                )
+        else:
+            set_body = build_set(exercise)
+            sets = [dict(set_body) for _ in range(exercise["sets"])]
         exercises_body.append(
             {
                 "exercise_template_id": template_id,
                 "superset_id": None,
                 "rest_seconds": exercise.get("rest_seconds"),
                 "notes": exercise.get("notes", ""),
-                "sets": [dict(set_body) for _ in range(exercise["sets"])],
+                "sets": sets,
             }
         )
 
@@ -647,18 +662,20 @@ def cmd_create_routines(args):
 # subcommand: update-routines
 # ---------------------------------------------------------------------------
 
-def keep_logged_values(body, live):
+def keep_logged_values(body, live, routine_entry):
     """Copies weight_kg and reps already set on Hevy into the PUT body, so an
     update does not erase them. Exercises match by template id, in order;
     sets match by index."""
     pool = {}
     for ex in live.get("exercises", []):
         pool.setdefault(ex.get("exercise_template_id"), []).append(ex)
-    for ex in body["routine"]["exercises"]:
+    for ex, spec_ex in zip(body["routine"]["exercises"], routine_entry["exercises"]):
         matches = pool.get(ex["exercise_template_id"])
         if not matches:
             continue
         live_sets = matches.pop(0).get("sets", [])
+        if "set_list" in spec_ex:
+            continue
         for new_set, old_set in zip(ex["sets"], live_sets):
             for key in ("weight_kg", "reps"):
                 if old_set.get(key) is not None:
@@ -713,7 +730,7 @@ def cmd_update_routines(args):
                 f"Refusing to update {routine_entry['title']!r} ({hevy_id}): "
                 f"it is not in folder {folder_title!r}."
             )
-        keep_logged_values(body, live)
+        keep_logged_values(body, live, routine_entry)
 
     for routine_entry, body in bodies:
         request("PUT", f"/v1/routines/{routine_entry['hevy_id']}", api_key, json_body=body)
@@ -803,7 +820,9 @@ def format_rest(exercise):
 
 def working_sets(routine):
     return sum(
-        ex["sets"] for ex in routine["exercises"] if is_working_set_exercise(ex["exercise"])
+        ex["sets"]
+        for ex in routine["exercises"]
+        if is_working_set_exercise(ex["exercise"]) and ex.get("set_type") != "warmup"
     )
 
 
