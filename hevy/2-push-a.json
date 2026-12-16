@@ -2,13 +2,20 @@
   "id": "568bee7b-e91d-42f9-9837-440231d72237",
   "title": "2-push-a",
   "folder_id": 4069295,
-  "updated_at": "2026-12-03T23:04:49.901Z",
+  "updated_at": "2026-12-16T10:01:50.714Z",
   "created_at": "2026-11-10T22:17:15.582Z",
   "exercises": [
     {
       "index": 0,
       "title": "Ankle Circles",
       "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+      "pinned_notes": [
+        {
+          "id": "7dc09a09-6f73-493a-a1fc-35063d819e54",
+          "content": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+          "created_at": "2026-12-16T10:01:50.723Z"
+        }
+      ],
       "exercise_template_id": "cd46592b-323d-4ce2-a303-cad205d79f6c",
       "superset_id": null,
       "sets": [
@@ -30,9 +37,10 @@
     },
     {
       "index": 1,
-      "title": "Front Raise (Dumbbell)",
+      "title": "Planche-Lean Hold",
       "notes": null,
-      "exercise_template_id": "8293E554",
+      "pinned_notes": [],
+      "exercise_template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
       "superset_id": null,
       "sets": [
         {
@@ -41,30 +49,7 @@
           "weight_kg": null,
           "reps": null,
           "distance_meters": null,
-          "duration_seconds": null,
-          "custom_metric": null,
-          "rep_range": {
-            "start": 8,
-            "end": 10
-          }
-        }
-      ],
-      "rest_seconds": 60
-    },
-    {
-      "index": 2,
-      "title": "Planche-Lean Hold",
-      "notes": null,
-      "exercise_template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
-      "superset_id": null,
-      "sets": [
-        {
-          "index": 0,
-          "type": "normal",
-          "weight_kg": null,
-          "reps": null,
-          "distance_meters": null,
-          "duration_seconds": 30,
+          "duration_seconds": 10,
           "custom_metric": null
         },
         {
@@ -73,23 +58,72 @@
           "weight_kg": null,
           "reps": null,
           "distance_meters": null,
-          "duration_seconds": 30,
+          "duration_seconds": 26,
+          "custom_metric": null
+        },
+        {
+          "index": 2,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 20,
           "custom_metric": null
         }
       ],
       "rest_seconds": 180
     },
     {
-      "index": 3,
+      "index": 2,
       "title": "Incline Bench Press (Dumbbell)",
       "notes": null,
+      "pinned_notes": [],
       "exercise_template_id": "07B38369",
       "superset_id": null,
       "sets": [
         {
           "index": 0,
+          "type": "warmup",
+          "weight_kg": 14,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 7,
+            "end": 7
+          }
+        },
+        {
+          "index": 1,
+          "type": "warmup",
+          "weight_kg": 20,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 5
+          }
+        },
+        {
+          "index": 2,
+          "type": "warmup",
+          "weight_kg": 24,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 1,
+            "end": 1
+          }
+        },
+        {
+          "index": 3,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 26,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -100,9 +134,85 @@
           }
         },
         {
-          "index": 1,
+          "index": 4,
           "type": "normal",
-          "weight_kg": null,
+          "weight_kg": 24,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 3,
+      "title": "Chest Fly (Machine)",
+      "notes": null,
+      "pinned_notes": [],
+      "exercise_template_id": "78683336",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": 37.5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 7,
+            "end": 7
+          }
+        },
+        {
+          "index": 1,
+          "type": "warmup",
+          "weight_kg": 56.5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 5
+          }
+        },
+        {
+          "index": 2,
+          "type": "warmup",
+          "weight_kg": 67.5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 1,
+            "end": 1
+          }
+        },
+        {
+          "index": 3,
+          "type": "normal",
+          "weight_kg": 75,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 4,
+          "type": "normal",
+          "weight_kg": 70,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -117,13 +227,53 @@
     },
     {
       "index": 4,
-      "title": "Chest Fly (Machine)",
+      "title": "Lateral Raise (Machine)",
       "notes": null,
-      "exercise_template_id": "78683336",
+      "pinned_notes": [],
+      "exercise_template_id": "D5D0354D",
       "superset_id": null,
       "sets": [
         {
           "index": 0,
+          "type": "warmup",
+          "weight_kg": 35,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 7,
+            "end": 7
+          }
+        },
+        {
+          "index": 1,
+          "type": "warmup",
+          "weight_kg": 52.5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 5
+          }
+        },
+        {
+          "index": 2,
+          "type": "warmup",
+          "weight_kg": 63,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 1,
+            "end": 1
+          }
+        },
+        {
+          "index": 3,
           "type": "normal",
           "weight_kg": 70,
           "reps": null,
@@ -136,9 +286,9 @@
           }
         },
         {
-          "index": 1,
+          "index": 4,
           "type": "normal",
-          "weight_kg": 70,
+          "weight_kg": 65,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -153,51 +303,61 @@
     },
     {
       "index": 5,
-      "title": "Lateral Raise (Machine)",
-      "notes": null,
-      "exercise_template_id": "D5D0354D",
-      "superset_id": null,
-      "sets": [
-        {
-          "index": 0,
-          "type": "normal",
-          "weight_kg": 70,
-          "reps": null,
-          "distance_meters": null,
-          "duration_seconds": null,
-          "custom_metric": null,
-          "rep_range": {
-            "start": 5,
-            "end": 8
-          }
-        },
-        {
-          "index": 1,
-          "type": "normal",
-          "weight_kg": 70,
-          "reps": null,
-          "distance_meters": null,
-          "duration_seconds": null,
-          "custom_metric": null,
-          "rep_range": {
-            "start": 5,
-            "end": 8
-          }
-        }
-      ],
-      "rest_seconds": 180
-    },
-    {
-      "index": 6,
       "title": "Overhead Triceps Extension (Cable)",
       "notes": "Iso-lateral, no attachment, deep (~45\u00b0)",
+      "pinned_notes": [
+        {
+          "id": "664afc81-1524-4a37-ab1a-25106c7aa7f0",
+          "content": "Iso-lateral, no attachment, deep (~45\u00b0)",
+          "created_at": "2026-12-16T10:01:50.723Z"
+        }
+      ],
       "exercise_template_id": "B5EFBF9C",
       "superset_id": null,
       "sets": [
         {
           "index": 0,
+          "type": "warmup",
+          "weight_kg": 5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 7,
+            "end": 7
+          }
+        },
+        {
+          "index": 1,
+          "type": "warmup",
+          "weight_kg": 7.5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 5
+          }
+        },
+        {
+          "index": 2,
+          "type": "warmup",
+          "weight_kg": 9,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 1,
+            "end": 1
+          }
+        },
+        {
+          "index": 3,
           "type": "normal",
-          "weight_kg": 12.5,
+          "weight_kg": 10,
           "reps": null,
           "distance_meters": null,
           "duration_seconds": null,
@@ -205,29 +365,6 @@
           "rep_range": {
             "start": 5,
             "end": 8
-          }
-        }
-      ],
-      "rest_seconds": 180
-    },
-    {
-      "index": 7,
-      "title": "Back Extension (Machine)",
-      "notes": null,
-      "exercise_template_id": "A05C064D",
-      "superset_id": null,
-      "sets": [
-        {
-          "index": 0,
-          "type": "normal",
-          "weight_kg": null,
-          "reps": null,
-          "distance_meters": null,
-          "duration_seconds": null,
-          "custom_metric": null,
-          "rep_range": {
-            "start": 8,
-            "end": 12
           }
         }
       ],

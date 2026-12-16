@@ -17,16 +17,16 @@
             10
           ],
           "rest_seconds": 30,
-          "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only."
-        },
-        {
-          "exercise": "Dead Hang",
-          "template_id": "B9380898",
-          "kind": "duration",
-          "sets": 1,
-          "set_type": "warmup",
-          "duration_seconds": 45,
-          "rest_seconds": 60
+          "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+          "set_list": [
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 10,
+                "end": 10
+              }
+            }
+          ]
         },
         {
           "exercise": "Lat Pulldown (Cable)",
@@ -37,7 +37,49 @@
             5,
             8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 42.5,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 64,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 76.5,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 85,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 90,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         },
         {
           "exercise": "Seated Row (Machine)",
@@ -48,18 +90,49 @@
             5,
             8
           ],
-          "rest_seconds": 180
-        },
-        {
-          "exercise": "Shrug (Machine)",
-          "template_id": "19A38071",
-          "kind": "weight_reps",
-          "sets": 1,
-          "rep_range": [
-            8,
-            12
-          ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 50,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 75,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 90,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 100,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 100,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         },
         {
           "exercise": "Dragonfly (Advanced Tuck)",
@@ -70,7 +143,30 @@
             6,
             10
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 3,
+                "end": 3
+              }
+            },
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 6,
+                "end": 10
+              }
+            },
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 6,
+                "end": 10
+              }
+            }
+          ]
         },
         {
           "exercise": "Preacher Curls (Machine Plates)",
@@ -81,24 +177,85 @@
             5,
             8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 27.5,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 41.5,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 49.5,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 55,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 50,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         },
         {
           "exercise": "Weighted Dead Hang",
           "template_id": "126b1037-136e-4562-b44d-1b2fb6c27d9c",
           "kind": "duration",
           "sets": 1,
-          "duration_seconds": 36,
-          "rest_seconds": 180
+          "duration_seconds": 57,
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "normal",
+              "weight_kg": 50,
+              "duration_seconds": 57
+            }
+          ]
         },
         {
-          "exercise": "Wall Sit Toe Hold",
-          "template_id": "6a972fe4-65f5-464a-961e-0daf23e2349d",
-          "kind": "duration",
-          "sets": 2,
-          "duration_seconds": 40,
-          "rest_seconds": 60,
-          "notes": "(For ankle injury) Back on wall, hips higher than knees (shallow squat, not 90\u00b0), heels off the floor, weight on your toes and forefoot. Hold, stay at or below 3/10 pain."
+          "exercise": "Pull Up",
+          "template_id": "1B2B1E7C",
+          "kind": "reps",
+          "sets": 1,
+          "rep_range": [
+            3,
+            5
+          ],
+          "rest_seconds": 180,
+          "notes": "High pull-ups, explosive, bar to chest.\nMuscle-up progression: high pull-up to chest > bar to lower chest/sternum > slow muscle-up negatives or band-assisted > strict muscle-up.",
+          "set_list": [
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 3,
+                "end": 5
+              }
+            }
+          ]
         }
       ]
     },
@@ -118,27 +275,38 @@
             10
           ],
           "rest_seconds": 30,
-          "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only."
-        },
-        {
-          "exercise": "Front Raise (Dumbbell)",
-          "template_id": "8293E554",
-          "kind": "weight_reps",
-          "sets": 1,
-          "set_type": "warmup",
-          "rep_range": [
-            8,
-            10
-          ],
-          "rest_seconds": 60
+          "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+          "set_list": [
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 10,
+                "end": 10
+              }
+            }
+          ]
         },
         {
           "exercise": "Planche-Lean Hold",
           "template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
           "kind": "duration",
           "sets": 2,
-          "duration_seconds": 30,
-          "rest_seconds": 180
+          "duration_seconds": 26,
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "duration_seconds": 10
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 26
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 20
+            }
+          ]
         },
         {
           "exercise": "Incline Bench Press (Dumbbell)",
@@ -149,7 +317,49 @@
             5,
             8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 14,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 20,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 24,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 26,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 24,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         },
         {
           "exercise": "Chest Fly (Machine)",
@@ -160,7 +370,49 @@
             5,
             8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 37.5,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 56.5,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 67.5,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 75,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 70,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         },
         {
           "exercise": "Lateral Raise (Machine)",
@@ -171,7 +423,49 @@
             5,
             8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 35,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 52.5,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 63,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 70,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 65,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         },
         {
           "exercise": "Overhead Triceps Extension (Cable)",
@@ -183,18 +477,41 @@
             8
           ],
           "rest_seconds": 180,
-          "notes": "Iso-lateral, no attachment, deep (~45\u00b0)"
-        },
-        {
-          "exercise": "Back Extension (Machine)",
-          "template_id": "A05C064D",
-          "kind": "weight_reps",
-          "sets": 1,
-          "rep_range": [
-            8,
-            12
-          ],
-          "rest_seconds": 180
+          "notes": "Iso-lateral, no attachment, deep (~45\u00b0)",
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 5,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 7.5,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 9,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 10,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         }
       ]
     },
@@ -214,7 +531,16 @@
             10
           ],
           "rest_seconds": 30,
-          "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only."
+          "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+          "set_list": [
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 10,
+                "end": 10
+              }
+            }
+          ]
         },
         {
           "exercise": "Dead Hang",
@@ -222,8 +548,14 @@
           "kind": "duration",
           "sets": 1,
           "set_type": "warmup",
-          "duration_seconds": 45,
-          "rest_seconds": 60
+          "duration_seconds": 30,
+          "rest_seconds": 60,
+          "set_list": [
+            {
+              "type": "warmup",
+              "duration_seconds": 30
+            }
+          ]
         },
         {
           "exercise": "Pull Up (Weighted)",
@@ -234,18 +566,94 @@
             5,
             8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 0,
+              "rep_range": {
+                "start": 2,
+                "end": 2
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 0,
+              "rep_range": {
+                "start": 2,
+                "end": 2
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 20,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 20,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         },
         {
-          "exercise": "Bent Over Row (Barbell)",
-          "template_id": "55E6546F",
+          "exercise": "Seated Row (Machine)",
+          "template_id": "1DF4A847",
           "kind": "weight_reps",
           "sets": 2,
           "rep_range": [
             5,
             8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 50,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 75,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 90,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 100,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 100,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         },
         {
           "exercise": "Dragonfly (Advanced Tuck)",
@@ -256,7 +664,30 @@
             6,
             10
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 3,
+                "end": 3
+              }
+            },
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 6,
+                "end": 10
+              }
+            },
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 6,
+                "end": 10
+              }
+            }
+          ]
         },
         {
           "exercise": "Rear Delt Reverse Fly (Machine)",
@@ -268,35 +699,85 @@
             8
           ],
           "rest_seconds": 180,
-          "notes": "Iso-lateral\nLRLR"
-        },
-        {
-          "exercise": "Nya Forearm Curls (Cable)",
-          "template_id": "cd9e2a0a-bf35-4651-9698-ded8af9c4b7f",
-          "kind": "weight_reps",
-          "sets": 1,
-          "rep_range": [
-            8,
-            12
-          ],
-          "rest_seconds": 180
+          "notes": "Iso-lateral\nLLR (1. L ging afoch nimma, nach #1 nur kurze Pause)",
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 25,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 37.5,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 45,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 50,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 45,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         },
         {
           "exercise": "Weighted Dead Hang",
           "template_id": "126b1037-136e-4562-b44d-1b2fb6c27d9c",
           "kind": "duration",
           "sets": 1,
-          "duration_seconds": 47,
-          "rest_seconds": 180
+          "duration_seconds": 42,
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "normal",
+              "weight_kg": 45,
+              "duration_seconds": 42
+            }
+          ]
         },
         {
-          "exercise": "Wall Sit Toe Hold",
-          "template_id": "6a972fe4-65f5-464a-961e-0daf23e2349d",
-          "kind": "duration",
-          "sets": 2,
-          "duration_seconds": 40,
-          "rest_seconds": 60,
-          "notes": "(For ankle injury) Back on wall, hips higher than knees (shallow squat, not 90\u00b0), heels off the floor, weight on your toes and forefoot. Hold, stay at or below 3/10 pain."
+          "exercise": "Pull Up",
+          "template_id": "1B2B1E7C",
+          "kind": "reps",
+          "sets": 1,
+          "rep_range": [
+            3,
+            5
+          ],
+          "rest_seconds": 180,
+          "notes": "High pull-ups, explosive, bar to chest.\nMuscle-up progression: high pull-up to chest > bar to lower chest/sternum > slow muscle-up negatives or band-assisted > strict muscle-up.",
+          "set_list": [
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 3,
+                "end": 5
+              }
+            }
+          ]
         }
       ]
     },
@@ -316,27 +797,38 @@
             10
           ],
           "rest_seconds": 30,
-          "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only."
-        },
-        {
-          "exercise": "Front Raise (Dumbbell)",
-          "template_id": "8293E554",
-          "kind": "weight_reps",
-          "sets": 1,
-          "set_type": "warmup",
-          "rep_range": [
-            8,
-            10
-          ],
-          "rest_seconds": 60
+          "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+          "set_list": [
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 10,
+                "end": 10
+              }
+            }
+          ]
         },
         {
           "exercise": "Planche-Lean Hold",
           "template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
           "kind": "duration",
           "sets": 2,
-          "duration_seconds": 20,
-          "rest_seconds": 180
+          "duration_seconds": 28,
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "duration_seconds": 10
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 28
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 23
+            }
+          ]
         },
         {
           "exercise": "Push Up - Close Grip",
@@ -347,7 +839,30 @@
             5,
             8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         },
         {
           "exercise": "Chest Fly (Machine)",
@@ -358,7 +873,49 @@
             5,
             8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 50,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 75,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 90,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 100,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 100,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         },
         {
           "exercise": "Lateral Raise (Machine)",
@@ -369,7 +926,49 @@
             5,
             8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 41,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 61.5,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 74,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 82,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 82,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
         },
         {
           "exercise": "Triceps Pushdown",
@@ -380,7 +979,594 @@
             5,
             8
           ],
-          "rest_seconds": 180
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 18,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 27,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 32.5,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 36,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 14,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "5-legs",
+      "hevy_id": "382a5a53-f5af-42fd-8c50-c80884d0f4e2",
+      "notes": "",
+      "exercises": [
+        {
+          "exercise": "Ankle Circles",
+          "template_id": "cd46592b-323d-4ce2-a303-cad205d79f6c",
+          "kind": "reps",
+          "sets": 1,
+          "set_type": "warmup",
+          "rep_range": [
+            10,
+            10
+          ],
+          "rest_seconds": 30,
+          "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+          "set_list": [
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 10,
+                "end": 10
+              }
+            }
+          ]
+        },
+        {
+          "exercise": "Romanian Deadlift (Barbell)",
+          "template_id": "2B4B7310",
+          "kind": "weight_reps",
+          "sets": 1,
+          "rep_range": [
+            5,
+            8
+          ],
+          "rest_seconds": 240,
+          "set_list": [
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
+        },
+        {
+          "exercise": "Lying Leg Curl (Machine)",
+          "template_id": "B8127AD1",
+          "kind": "weight_reps",
+          "sets": 2,
+          "rep_range": [
+            5,
+            8
+          ],
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 52.5,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 79,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 94.5,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 105,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 105,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
+        },
+        {
+          "exercise": "Leg Extension (Machine)",
+          "template_id": "75A4F6C4",
+          "kind": "weight_reps",
+          "sets": 2,
+          "rep_range": [
+            5,
+            8
+          ],
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 67.5,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 101.5,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 121.5,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 135,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 135,
+              "rep_range": {
+                "start": 5,
+                "end": 8
+              }
+            }
+          ]
+        },
+        {
+          "exercise": "Hip Adduction (Machine)",
+          "template_id": "8BEBFED6",
+          "kind": "weight_reps",
+          "sets": 1,
+          "rep_range": [
+            8,
+            10
+          ],
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 65,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 97.5,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 117,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 130,
+              "rep_range": {
+                "start": 8,
+                "end": 10
+              }
+            }
+          ]
+        },
+        {
+          "exercise": "Hip Abduction (Machine)",
+          "template_id": "F4B4C6EE",
+          "kind": "weight_reps",
+          "sets": 1,
+          "rep_range": [
+            8,
+            10
+          ],
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "weight_kg": 40,
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 60,
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "weight_kg": 72,
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "weight_kg": 80,
+              "rep_range": {
+                "start": 8,
+                "end": 10
+              }
+            }
+          ]
+        },
+        {
+          "exercise": "Back Extension (Machine)",
+          "template_id": "A05C064D",
+          "kind": "weight_reps",
+          "sets": 1,
+          "rep_range": [
+            8,
+            12
+          ],
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 8,
+                "end": 12
+              }
+            }
+          ]
+        },
+        {
+          "exercise": "Shrug (Smith Machine)",
+          "template_id": "742E5BD5",
+          "kind": "weight_reps",
+          "sets": 1,
+          "rep_range": [
+            8,
+            12
+          ],
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 7,
+                "end": 7
+              }
+            },
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 5,
+                "end": 5
+              }
+            },
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 1,
+                "end": 1
+              }
+            },
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 8,
+                "end": 12
+              }
+            }
+          ]
+        },
+        {
+          "exercise": "Wall Sit Toe Hold",
+          "template_id": "6a972fe4-65f5-464a-961e-0daf23e2349d",
+          "kind": "duration",
+          "sets": 2,
+          "duration_seconds": 40,
+          "rest_seconds": 60,
+          "notes": "(For ankle injury) Back on wall, hips higher than knees (shallow squat, not 90\u00b0), heels off the floor, weight on your toes and forefoot. Hold, stay at or below 3/10 pain.",
+          "set_list": [
+            {
+              "type": "normal",
+              "duration_seconds": 40
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "6-cali",
+      "hevy_id": "081f7ddd-46f4-477e-837c-5b7d0662b0ba",
+      "notes": "",
+      "exercises": [
+        {
+          "exercise": "Ankle Circles",
+          "template_id": "cd46592b-323d-4ce2-a303-cad205d79f6c",
+          "kind": "reps",
+          "sets": 1,
+          "set_type": "warmup",
+          "rep_range": [
+            10,
+            10
+          ],
+          "rest_seconds": 30,
+          "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+          "set_list": [
+            {
+              "type": "warmup",
+              "rep_range": {
+                "start": 10,
+                "end": 10
+              }
+            }
+          ]
+        },
+        {
+          "exercise": "Handstand Hold",
+          "template_id": "BE3615CF",
+          "kind": "duration",
+          "sets": 3,
+          "duration_seconds": 30,
+          "rest_seconds": 180,
+          "notes": "Chest to wall. Walk up the wall, no kick-up (right ankle).",
+          "set_list": [
+            {
+              "type": "normal",
+              "duration_seconds": 30
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 30
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 30
+            }
+          ]
+        },
+        {
+          "exercise": "Pull Up",
+          "template_id": "1B2B1E7C",
+          "kind": "reps",
+          "sets": 3,
+          "rep_range": [
+            3,
+            5
+          ],
+          "rest_seconds": 180,
+          "notes": "High pull-ups, explosive, bar to chest.\nMuscle-up progression: high pull-up to chest > bar to lower chest/sternum > slow muscle-up negatives or band-assisted > strict muscle-up.",
+          "set_list": [
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 3,
+                "end": 5
+              }
+            },
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 3,
+                "end": 5
+              }
+            },
+            {
+              "type": "normal",
+              "rep_range": {
+                "start": 3,
+                "end": 5
+              }
+            }
+          ]
+        },
+        {
+          "exercise": "Tuck Front Lever Hold",
+          "template_id": "b08c25ec-9dad-45fa-8c88-d65e43df4c13",
+          "kind": "duration",
+          "sets": 3,
+          "duration_seconds": 10,
+          "rest_seconds": 180,
+          "notes": "Tuck front lever (1st progression).",
+          "set_list": [
+            {
+              "type": "normal",
+              "duration_seconds": 10
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 10
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 10
+            }
+          ]
+        },
+        {
+          "exercise": "Planche-Lean Hold",
+          "template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
+          "kind": "duration",
+          "sets": 3,
+          "duration_seconds": 15,
+          "rest_seconds": 180,
+          "set_list": [
+            {
+              "type": "warmup",
+              "duration_seconds": 10
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 15
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 15
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 15
+            }
+          ]
+        },
+        {
+          "exercise": "Stretching",
+          "template_id": "527DA061",
+          "kind": "duration",
+          "sets": 2,
+          "duration_seconds": 60,
+          "rest_seconds": 60,
+          "notes": "Before L-sit: seated pike fold, knees locked, toes pointed. Then 10 seated compression leg lifts (hands beside knees). For cramps and full leg extension.",
+          "set_list": [
+            {
+              "type": "normal",
+              "duration_seconds": 60
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 60
+            }
+          ]
+        },
+        {
+          "exercise": "L-Sit Hold",
+          "template_id": "6D54A050",
+          "kind": "duration",
+          "sets": 3,
+          "duration_seconds": 15,
+          "rest_seconds": 180,
+          "notes": "Max hold per set.",
+          "set_list": [
+            {
+              "type": "normal",
+              "duration_seconds": 15
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 15
+            },
+            {
+              "type": "normal",
+              "duration_seconds": 15
+            }
+          ]
         }
       ]
     }

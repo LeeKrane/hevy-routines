@@ -116,73 +116,99 @@ Renders the split below from `routines.json`.
 <!-- split:start -->
 ### 1-pull-a
 
-Working sets: 12
+Working sets: 8
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
 | 1 | Ankle Circles | 1 | 10-10 | 30 s |
-| 2 | Dead Hang | 1 | 45 s | 60 s |
-| 3 | Lat Pulldown (Cable) | 2 | 5-8 | 180 s |
-| 4 | Seated Row (Machine) | 2 | 5-8 | 180 s |
-| 5 | Shrug (Machine) | 1 | 8-12 | 180 s |
-| 6 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
-| 7 | Preacher Curls (Machine Plates) | 2 | 5-8 | 180 s |
-| 8 | Weighted Dead Hang | 1 | 36 s | 180 s |
-| 9 | Wall Sit Toe Hold | 2 | 40 s | 60 s |
+| 2 | Lat Pulldown (Cable) | 2 | 5-8 | 180 s |
+| 3 | Seated Row (Machine) | 2 | 5-8 | 180 s |
+| 4 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
+| 5 | Preacher Curls (Machine Plates) | 2 | 5-8 | 180 s |
+| 6 | Weighted Dead Hang | 1 | 57 s | 180 s |
+| 7 | Pull Up | 1 | 3-5 | 180 s |
 
 ### 2-push-a
 
-Working sets: 12
+Working sets: 9
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
 | 1 | Ankle Circles | 1 | 10-10 | 30 s |
-| 2 | Front Raise (Dumbbell) | 1 | 8-10 | 60 s |
-| 3 | Planche-Lean Hold | 2 | 30 s | 180 s |
-| 4 | Incline Bench Press (Dumbbell) | 2 | 5-8 | 180 s |
-| 5 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
-| 6 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
-| 7 | Overhead Triceps Extension (Cable) | 1 | 5-8 | 180 s |
-| 8 | Back Extension (Machine) | 1 | 8-12 | 180 s |
+| 2 | Planche-Lean Hold | 2 | 26 s | 180 s |
+| 3 | Incline Bench Press (Dumbbell) | 2 | 5-8 | 180 s |
+| 4 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
+| 5 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
+| 6 | Overhead Triceps Extension (Cable) | 1 | 5-8 | 180 s |
 
 ### 3-pull-b
 
-Working sets: 12
+Working sets: 8
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
 | 1 | Ankle Circles | 1 | 10-10 | 30 s |
-| 2 | Dead Hang | 1 | 45 s | 60 s |
+| 2 | Dead Hang | 1 | 30 s | 60 s |
 | 3 | Pull Up (Weighted) | 2 | 5-8 | 180 s |
-| 4 | Bent Over Row (Barbell) | 2 | 5-8 | 180 s |
+| 4 | Seated Row (Machine) | 2 | 5-8 | 180 s |
 | 5 | Dragonfly (Advanced Tuck) | 2 | 6-10 | 180 s |
 | 6 | Rear Delt Reverse Fly (Machine) | 2 | 5-8 | 180 s |
-| 7 | Nya Forearm Curls (Cable) | 1 | 8-12 | 180 s |
-| 8 | Weighted Dead Hang | 1 | 47 s | 180 s |
-| 9 | Wall Sit Toe Hold | 2 | 40 s | 60 s |
+| 7 | Weighted Dead Hang | 1 | 42 s | 180 s |
+| 8 | Pull Up | 1 | 3-5 | 180 s |
 
 ### 4-push-b
 
-Working sets: 12
+Working sets: 10
 
 | # | Exercise | Sets | Reps | Rest |
 | --- | --- | --- | --- | --- |
 | 1 | Ankle Circles | 1 | 10-10 | 30 s |
-| 2 | Front Raise (Dumbbell) | 1 | 8-10 | 60 s |
-| 3 | Planche-Lean Hold | 2 | 20 s | 180 s |
-| 4 | Push Up - Close Grip | 2 | 5-8 | 180 s |
-| 5 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
-| 6 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
-| 7 | Triceps Pushdown | 2 | 5-8 | 180 s |
+| 2 | Planche-Lean Hold | 2 | 28 s | 180 s |
+| 3 | Push Up - Close Grip | 2 | 5-8 | 180 s |
+| 4 | Chest Fly (Machine) | 2 | 5-8 | 180 s |
+| 5 | Lateral Raise (Machine) | 2 | 5-8 | 180 s |
+| 6 | Triceps Pushdown | 2 | 5-8 | 180 s |
+
+### 5-legs
+
+Working sets: 11
+
+| # | Exercise | Sets | Reps | Rest |
+| --- | --- | --- | --- | --- |
+| 1 | Ankle Circles | 1 | 10-10 | 30 s |
+| 2 | Romanian Deadlift (Barbell) | 1 | 5-8 | 240 s |
+| 3 | Lying Leg Curl (Machine) | 2 | 5-8 | 180 s |
+| 4 | Leg Extension (Machine) | 2 | 5-8 | 180 s |
+| 5 | Hip Adduction (Machine) | 1 | 8-10 | 180 s |
+| 6 | Hip Abduction (Machine) | 1 | 8-10 | 180 s |
+| 7 | Back Extension (Machine) | 1 | 8-12 | 180 s |
+| 8 | Shrug (Smith Machine) | 1 | 8-12 | 180 s |
+| 9 | Wall Sit Toe Hold | 2 | 40 s | 60 s |
+
+### 6-cali
+
+Working sets: 15
+
+| # | Exercise | Sets | Reps | Rest |
+| --- | --- | --- | --- | --- |
+| 1 | Ankle Circles | 1 | 10-10 | 30 s |
+| 2 | Handstand Hold | 3 | 30 s | 180 s |
+| 3 | Pull Up | 3 | 3-5 | 180 s |
+| 4 | Tuck Front Lever Hold | 3 | 10 s | 180 s |
+| 5 | Planche-Lean Hold | 3 | 15 s | 180 s |
+| 6 | Stretching | 2 | 60 s | 60 s |
+| 7 | L-Sit Hold | 3 | 15 s | 180 s |
 
 ### Overview
 
 | Day | Routine | Working sets | Exercises |
 | --- | --- | --- | --- |
-| 1 | 1-pull-a | 12 | Ankle Circles, Dead Hang, Lat Pulldown, Seated Row, Shrug, Dragonfly, Preacher Curls, Weighted Dead Hang, Wall Sit Toe Hold |
-| 2 | 2-push-a | 12 | Ankle Circles, Front Raise, Planche-Lean Hold, Incline Bench Press, Chest Fly, Lateral Raise, Overhead Triceps Extension, Back Extension |
-| 3 | 3-pull-b | 12 | Ankle Circles, Dead Hang, Pull Up, Bent Over Row, Dragonfly, Rear Delt Reverse Fly, Nya Forearm Curls, Weighted Dead Hang, Wall Sit Toe Hold |
-| 4 | 4-push-b | 12 | Ankle Circles, Front Raise, Planche-Lean Hold, Push Up, Chest Fly, Lateral Raise, Triceps Pushdown |
+| 1 | 1-pull-a | 8 | Ankle Circles, Lat Pulldown, Seated Row, Dragonfly, Preacher Curls, Weighted Dead Hang, Pull Up |
+| 2 | 2-push-a | 9 | Ankle Circles, Planche-Lean Hold, Incline Bench Press, Chest Fly, Lateral Raise, Overhead Triceps Extension |
+| 3 | 3-pull-b | 8 | Ankle Circles, Dead Hang, Pull Up, Seated Row, Dragonfly, Rear Delt Reverse Fly, Weighted Dead Hang, Pull Up |
+| 4 | 4-push-b | 10 | Ankle Circles, Planche-Lean Hold, Push Up, Chest Fly, Lateral Raise, Triceps Pushdown |
+| 5 | 5-legs | 11 | Ankle Circles, Romanian Deadlift, Lying Leg Curl, Leg Extension, Hip Adduction, Hip Abduction, Back Extension, Shrug, Wall Sit Toe Hold |
+| 6 | 6-cali | 15 | Ankle Circles, Handstand Hold, Pull Up, Tuck Front Lever Hold, Planche-Lean Hold, Stretching, L-Sit Hold |
 
-_Pulled from Hevy on 2026-12-03 UTC._
+_Pulled from Hevy on 2026-12-16 UTC._
 <!-- split:end -->

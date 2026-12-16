@@ -1,0 +1,541 @@
+{
+  "id": "382a5a53-f5af-42fd-8c50-c80884d0f4e2",
+  "title": "5-legs",
+  "folder_id": 4069295,
+  "updated_at": "2026-12-16T10:01:57.742Z",
+  "created_at": "2026-12-16T10:01:57.742Z",
+  "exercises": [
+    {
+      "index": 0,
+      "title": "Ankle Circles",
+      "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+      "pinned_notes": [
+        {
+          "id": "efb23c53-9874-48f1-9d61-e490fd933dc5",
+          "content": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+          "created_at": "2026-12-16T10:01:57.744Z"
+        }
+      ],
+      "exercise_template_id": "cd46592b-323d-4ce2-a303-cad205d79f6c",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 10,
+            "end": 10
+          }
+        }
+      ],
+      "rest_seconds": 30
+    },
+    {
+      "index": 1,
+      "title": "Romanian Deadlift (Barbell)",
+      "notes": null,
+      "pinned_notes": [],
+      "exercise_template_id": "2B4B7310",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 7,
+            "end": 7
+          }
+        },
+        {
+          "index": 1,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 5
+          }
+        },
+        {
+          "index": 2,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 1,
+            "end": 1
+          }
+        },
+        {
+          "index": 3,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 240
+    },
+    {
+      "index": 2,
+      "title": "Lying Leg Curl (Machine)",
+      "notes": null,
+      "pinned_notes": [],
+      "exercise_template_id": "B8127AD1",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": 52.5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 7,
+            "end": 7
+          }
+        },
+        {
+          "index": 1,
+          "type": "warmup",
+          "weight_kg": 79,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 5
+          }
+        },
+        {
+          "index": 2,
+          "type": "warmup",
+          "weight_kg": 94.5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 1,
+            "end": 1
+          }
+        },
+        {
+          "index": 3,
+          "type": "normal",
+          "weight_kg": 105,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 4,
+          "type": "normal",
+          "weight_kg": 105,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 3,
+      "title": "Leg Extension (Machine)",
+      "notes": null,
+      "pinned_notes": [],
+      "exercise_template_id": "75A4F6C4",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": 67.5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 7,
+            "end": 7
+          }
+        },
+        {
+          "index": 1,
+          "type": "warmup",
+          "weight_kg": 101.5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 5
+          }
+        },
+        {
+          "index": 2,
+          "type": "warmup",
+          "weight_kg": 121.5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 1,
+            "end": 1
+          }
+        },
+        {
+          "index": 3,
+          "type": "normal",
+          "weight_kg": 135,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        },
+        {
+          "index": 4,
+          "type": "normal",
+          "weight_kg": 135,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 8
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 4,
+      "title": "Hip Adduction (Machine)",
+      "notes": null,
+      "pinned_notes": [],
+      "exercise_template_id": "8BEBFED6",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": 65,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 7,
+            "end": 7
+          }
+        },
+        {
+          "index": 1,
+          "type": "warmup",
+          "weight_kg": 97.5,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 5
+          }
+        },
+        {
+          "index": 2,
+          "type": "warmup",
+          "weight_kg": 117,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 1,
+            "end": 1
+          }
+        },
+        {
+          "index": 3,
+          "type": "normal",
+          "weight_kg": 130,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 8,
+            "end": 10
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 5,
+      "title": "Hip Abduction (Machine)",
+      "notes": null,
+      "pinned_notes": [],
+      "exercise_template_id": "F4B4C6EE",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": 40,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 7,
+            "end": 7
+          }
+        },
+        {
+          "index": 1,
+          "type": "warmup",
+          "weight_kg": 60,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 5
+          }
+        },
+        {
+          "index": 2,
+          "type": "warmup",
+          "weight_kg": 72,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 1,
+            "end": 1
+          }
+        },
+        {
+          "index": 3,
+          "type": "normal",
+          "weight_kg": 80,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 8,
+            "end": 10
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 6,
+      "title": "Back Extension (Machine)",
+      "notes": null,
+      "pinned_notes": [],
+      "exercise_template_id": "A05C064D",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 7,
+            "end": 7
+          }
+        },
+        {
+          "index": 1,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 5
+          }
+        },
+        {
+          "index": 2,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 1,
+            "end": 1
+          }
+        },
+        {
+          "index": 3,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 8,
+            "end": 12
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 7,
+      "title": "Shrug (Smith Machine)",
+      "notes": null,
+      "pinned_notes": [],
+      "exercise_template_id": "742E5BD5",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 7,
+            "end": 7
+          }
+        },
+        {
+          "index": 1,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 5,
+            "end": 5
+          }
+        },
+        {
+          "index": 2,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 1,
+            "end": 1
+          }
+        },
+        {
+          "index": 3,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 8,
+            "end": 12
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 8,
+      "title": "Wall Sit Toe Hold",
+      "notes": "(For ankle injury) Back on wall, hips higher than knees (shallow squat, not 90\u00b0), heels off the floor, weight on your toes and forefoot. Hold, stay at or below 3/10 pain.",
+      "pinned_notes": [
+        {
+          "id": "aa476ab0-6ea7-4b4f-aee1-feb2aba5ba86",
+          "content": "(For ankle injury) Back on wall, hips higher than knees (shallow squat, not 90\u00b0), heels off the floor, weight on your toes and forefoot. Hold, stay at or below 3/10 pain.",
+          "created_at": "2026-12-16T10:01:57.744Z"
+        }
+      ],
+      "exercise_template_id": "6a972fe4-65f5-464a-961e-0daf23e2349d",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 40,
+          "custom_metric": null
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 40,
+          "custom_metric": null
+        }
+      ],
+      "rest_seconds": 60
+    }
+  ]
+}

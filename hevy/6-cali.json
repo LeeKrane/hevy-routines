@@ -1,0 +1,309 @@
+{
+  "id": "081f7ddd-46f4-477e-837c-5b7d0662b0ba",
+  "title": "6-cali",
+  "folder_id": 4069295,
+  "updated_at": "2026-12-16T10:14:03.256Z",
+  "created_at": "2026-12-16T10:01:59.252Z",
+  "exercises": [
+    {
+      "index": 0,
+      "title": "Ankle Circles",
+      "notes": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+      "pinned_notes": [
+        {
+          "id": "81f200bd-87ba-464c-a363-716a6185a307",
+          "content": "(For ankle injury) Right ankle only. Slow full-range circles, 10 each way, then 10 up-and-down pumps. Pain-free range only.",
+          "created_at": "2026-12-16T10:14:03.263Z"
+        }
+      ],
+      "exercise_template_id": "cd46592b-323d-4ce2-a303-cad205d79f6c",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 10,
+            "end": 10
+          }
+        }
+      ],
+      "rest_seconds": 30
+    },
+    {
+      "index": 1,
+      "title": "Handstand Hold",
+      "notes": "Chest to wall. Walk up the wall, no kick-up (right ankle).",
+      "pinned_notes": [
+        {
+          "id": "498e2b6a-c2ad-48fc-933a-3958dfbb9b4a",
+          "content": "Chest to wall. Walk up the wall, no kick-up (right ankle).",
+          "created_at": "2026-12-16T10:14:03.263Z"
+        }
+      ],
+      "exercise_template_id": "BE3615CF",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 30,
+          "custom_metric": null
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 30,
+          "custom_metric": null
+        },
+        {
+          "index": 2,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 30,
+          "custom_metric": null
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 2,
+      "title": "Pull Up",
+      "notes": "High pull-ups, explosive, bar to chest.\nMuscle-up progression: high pull-up to chest > bar to lower chest/sternum > slow muscle-up negatives or band-assisted > strict muscle-up.",
+      "pinned_notes": [
+        {
+          "id": "25a95838-b48c-49ff-9f3a-62efd4196435",
+          "content": "High pull-ups, explosive, bar to chest.\nMuscle-up progression: high pull-up to chest > bar to lower chest/sternum > slow muscle-up negatives or band-assisted > strict muscle-up.",
+          "created_at": "2026-12-16T10:14:03.263Z"
+        }
+      ],
+      "exercise_template_id": "1B2B1E7C",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 3,
+            "end": 5
+          }
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 3,
+            "end": 5
+          }
+        },
+        {
+          "index": 2,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": null,
+          "custom_metric": null,
+          "rep_range": {
+            "start": 3,
+            "end": 5
+          }
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 3,
+      "title": "Tuck Front Lever Hold",
+      "notes": "Tuck front lever (1st progression).",
+      "pinned_notes": [
+        {
+          "id": "5ac56f05-ad12-4a9f-812f-453ff5fcf77f",
+          "content": "Tuck front lever (1st progression).",
+          "created_at": "2026-12-16T10:14:03.263Z"
+        }
+      ],
+      "exercise_template_id": "b08c25ec-9dad-45fa-8c88-d65e43df4c13",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 10,
+          "custom_metric": null
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 10,
+          "custom_metric": null
+        },
+        {
+          "index": 2,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 10,
+          "custom_metric": null
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 4,
+      "title": "Planche-Lean Hold",
+      "notes": null,
+      "pinned_notes": [],
+      "exercise_template_id": "ddfb5e39-9df0-4345-bd0b-3eb94b613ef0",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "warmup",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 10,
+          "custom_metric": null
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 15,
+          "custom_metric": null
+        },
+        {
+          "index": 2,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 15,
+          "custom_metric": null
+        },
+        {
+          "index": 3,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 15,
+          "custom_metric": null
+        }
+      ],
+      "rest_seconds": 180
+    },
+    {
+      "index": 5,
+      "title": "Stretching",
+      "notes": "Before L-sit: seated pike fold, knees locked, toes pointed. Then 10 seated compression leg lifts (hands beside knees). For cramps and full leg extension.",
+      "pinned_notes": [
+        {
+          "id": "8a0e4fe3-405a-4875-b485-d2b55af9ac58",
+          "content": "Before L-sit: seated pike fold, knees locked, toes pointed. Then 10 seated compression leg lifts (hands beside knees). For cramps and full leg extension.",
+          "created_at": "2026-12-16T10:14:03.263Z"
+        }
+      ],
+      "exercise_template_id": "527DA061",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 60,
+          "custom_metric": null
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 60,
+          "custom_metric": null
+        }
+      ],
+      "rest_seconds": 60
+    },
+    {
+      "index": 6,
+      "title": "L-Sit Hold",
+      "notes": "Max hold per set.",
+      "pinned_notes": [
+        {
+          "id": "7a48287e-977b-4870-83ec-a9737d927b31",
+          "content": "Max hold per set.",
+          "created_at": "2026-12-16T10:14:03.263Z"
+        }
+      ],
+      "exercise_template_id": "6D54A050",
+      "superset_id": null,
+      "sets": [
+        {
+          "index": 0,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 15,
+          "custom_metric": null
+        },
+        {
+          "index": 1,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 15,
+          "custom_metric": null
+        },
+        {
+          "index": 2,
+          "type": "normal",
+          "weight_kg": null,
+          "reps": null,
+          "distance_meters": null,
+          "duration_seconds": 15,
+          "custom_metric": null
+        }
+      ],
+      "rest_seconds": 180
+    }
+  ]
+}
