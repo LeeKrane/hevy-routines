@@ -26,7 +26,8 @@ existing titles).
    `python3 hevy.py update-routines --title <title> --apply` — overwrite
    an existing managed routine with its `routines.json` entry, then `pull`.
 4. `python3 hevy.py readme` — run this after every `pull` to keep
-   README.md's split tables in sync.
+   README.md's split showcase in sync. Usage docs live in
+   `docs/GUIDE.md`; README.md is the public showcase and must not link to it.
 
 ## Secrets
 

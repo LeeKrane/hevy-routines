@@ -788,34 +788,12 @@ def cmd_create_exercise(args):
 # subcommand: readme
 # ---------------------------------------------------------------------------
 
-def short_name(name):
-    """Trims a full exercise title down to a short display name by cutting
-    at the first ' (' or ' - '."""
-    cut = len(name)
-    for sep in (" (", " - "):
-        idx = name.find(sep)
-        if idx != -1:
-            cut = min(cut, idx)
-    return name[:cut].strip()
+DAY_STYLE = {"pull": "#257de0", "push": "#f47230", "legs": "#00b894", "cali": "#f2a600"}
 
 
 def is_working_set_exercise(name):
     lname = name.lower()
     return "dragonfly" not in lname and "stretch" not in lname
-
-
-def format_reps(exercise):
-    if exercise["kind"] == "duration":
-        return f"{exercise.get('duration_seconds')} s"
-    rep_range = exercise.get("rep_range")
-    if rep_range:
-        return f"{rep_range[0]}-{rep_range[1]}"
-    return "-"
-
-
-def format_rest(exercise):
-    rest = exercise.get("rest_seconds")
-    return f"{rest} s" if rest is not None else "-"
 
 
 def working_sets(routine):
@@ -826,37 +804,216 @@ def working_sets(routine):
     )
 
 
-def render_routine_table(routine):
-    lines = [f"### {routine['title']}", "", f"Working sets: {working_sets(routine)}", ""]
-    lines.append("| # | Exercise | Sets | Reps | Rest |")
-    lines.append("| --- | --- | --- | --- | --- |")
-    for i, ex in enumerate(routine["exercises"], start=1):
-        lines.append(
-            f"| {i} | {ex['exercise']} | {ex['sets']} | {format_reps(ex)} | {format_rest(ex)} |"
-        )
-    lines.append("")
+def set_list(ex):
+    return ex.get("set_list") or [build_set(ex) for _ in range(ex["sets"])]
+
+
+def warmup_count(routine):
+    return sum(
+        1
+        for ex in routine["exercises"]
+        if ex.get("set_type") != "warmup"
+        for s in set_list(ex)
+        if s.get("type") == "warmup"
+    )
+
+
+def day_label(title):
+    parts = title.split("-")
+    num = parts[0] if parts[0].isdigit() else ""
+    kind = parts[1] if len(parts) > 1 else title
+    name = " ".join(p.capitalize() if i == 0 else p.upper() for i, p in enumerate(parts[1:])) or title
+    return num, kind, name, DAY_STYLE.get(kind, "#6a4ce2")
+
+
+def fmt_set(s):
+    if s.get("duration_seconds") is not None:
+        return f"{s['duration_seconds']} s"
+    rr = s.get("rep_range") or {}
+    lo, hi = rr.get("start", s.get("reps")), rr.get("end", s.get("reps"))
+    reps = f"{lo}" if lo == hi else f"{lo}–{hi}"
+    return f"{reps} rep{'' if reps == '1' else 's'}"
+
+
+def fmt_sets(sets):
+    out = []
+    for s in sets:
+        text = fmt_set(s)
+        if out and out[-1][0] == text:
+            out[-1][1] += 1
+        else:
+            out.append([text, 1])
+    return "<br/>".join(t if n == 1 else f"{n} sets · {t}" for t, n in out)
+
+
+def cell(text):
+    return text.replace("|", "\\|").replace("\n", " · ")
+
+
+def badge(label, message, color):
+    enc = lambda t: str(t).replace("-", "--").replace("_", "__").replace(" ", "_")
+    return f'<img alt="{label}: {message}" src="https://img.shields.io/badge/{enc(label)}-{enc(message)}-{color}?style=for-the-badge">'
+
+
+def render_badges(spec):
+    routines = spec["routines"]
+    exercises = {ex["exercise"] for r in routines for ex in r["exercises"]}
+    return "<p align=\"center\">\n  " + "\n  ".join(
+        [
+            badge("training days", f"{len(routines)} + 1 rest", "257de0"),
+            badge("working sets", f"{sum(working_sets(r) for r in routines)} / week", "f47230"),
+            badge("warm-up sets", sum(warmup_count(r) for r in routines), "00b894"),
+            badge("exercises", len(exercises), "f2a600"),
+        ]
+    ) + "\n</p>"
+
+
+def render_cycle(spec):
+    lines = ["```mermaid", "flowchart LR"]
+    nodes = []
+    for i, r in enumerate(spec["routines"]):
+        num, kind, name, _ = day_label(r["title"])
+        nodes.append(f"D{i}")
+        lines.append(f'    D{i}["<b>Day {num}</b><br/>{name}<br/><small>{working_sets(r)} sets</small>"]:::{kind}')
+    rest_num = len(spec["routines"]) + 1
+    lines.append(f'    REST["<b>Day {rest_num}</b><br/>Rest"]:::rest')
+    lines.append("    " + " --> ".join(nodes + ["REST"]))
+    lines.append(f"    REST -. repeat .-> {nodes[0]}")
+    for kind, color in DAY_STYLE.items():
+        lines.append(f"    classDef {kind} fill:{color},stroke:{color},color:#ffffff")
+    lines.append("    classDef rest fill:#9c9c9c,stroke:#9c9c9c,color:#ffffff")
+    lines.append("```")
     return "\n".join(lines)
 
 
-def render_overview_table(spec):
-    lines = ["| Day | Routine | Working sets | Exercises |", "| --- | --- | --- | --- |"]
-    for routine in spec["routines"]:
-        title = routine["title"]
-        day = title.split("-", 1)[0]
-        day = day if day.isdigit() else ""
-        names = ", ".join(short_name(ex["exercise"]) for ex in routine["exercises"])
-        lines.append(f"| {day} | {title} | {working_sets(routine)} | {names} |")
+def render_glance(spec):
+    lines = [
+        "| Day | Focus | Exercises | Warm-up sets | Working sets |",
+        "| :---: | --- | :---: | :---: | :---: |",
+    ]
+    for r in spec["routines"]:
+        num, _, name, _ = day_label(r["title"])
+        lines.append(f"| {num} | **{name}** | {len(r['exercises'])} | {warmup_count(r)} | {working_sets(r)} |")
+    lines.append(f"| {len(spec['routines']) + 1} | **Rest** | – | – | – |")
+    return "\n".join(lines)
+
+
+def muscle_volume(spec, templates_by_id):
+    volume, hits = {}, {}
+    for r in spec["routines"]:
+        for ex in r["exercises"]:
+            t = templates_by_id.get(ex.get("template_id"), {})
+            primary = t.get("primary_muscle_group")
+            if (
+                not primary
+                or primary == "other"
+                or ex.get("set_type") == "warmup"
+                or not is_working_set_exercise(ex["exercise"])
+            ):
+                continue
+            volume[primary] = volume.get(primary, 0) + ex["sets"]
+            day = hits.setdefault(primary, {}).setdefault(r["title"], [0, False])
+            day[0] += ex["sets"]
+            for m in t.get("secondary_muscle_groups") or []:
+                hits.setdefault(m, {}).setdefault(r["title"], [0, False])[1] = True
+    return volume, hits
+
+
+def pretty_muscle(m):
+    return m.replace("_", " ").title()
+
+
+def render_volume_chart(volume):
+    ranked = sorted(volume.items(), key=lambda kv: (-kv[1], kv[0]))
+    labels = ", ".join(f'"{pretty_muscle(m)}"' for m, _ in ranked)
+    values = ", ".join(str(v) for _, v in ranked)
+    top = max(volume.values())
+    return "\n".join(
+        [
+            "```mermaid",
+            '%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "#257de0"}}}}%%',
+            "xychart-beta horizontal",
+            f"    x-axis [{labels}]",
+            f'    y-axis "Working sets per week (primary muscle)" 0 --> {top + 1}',
+            f"    bar [{values}]",
+            "```",
+        ]
+    )
+
+
+def render_heatmap(spec, volume, hits):
+    routines = spec["routines"]
+    head = " | ".join(f"{day_label(r['title'])[0]} · {day_label(r['title'])[2]}" for r in routines)
+    lines = [f"| Muscle | {head} |", "| --- | " + " | ".join(":---:" for _ in routines) + " |"]
+    for m in sorted(hits, key=lambda m: (-volume.get(m, 0), m)):
+        cells = []
+        for r in routines:
+            sets, secondary = hits[m].get(r["title"], [0, False])
+            cells.append(f"**●{sets}**" if sets else ("○" if secondary else ""))
+        lines.append(f"| {pretty_muscle(m)} | " + " | ".join(cells) + " |")
+    return "\n".join(lines)
+
+
+def render_routine_card(routine):
+    num, _, name, _ = day_label(routine["title"])
+    warmups = warmup_count(routine)
+    summary = (
+        f"<summary><b>Day {num} · {name}</b> &nbsp;—&nbsp; "
+        f"{len(routine['exercises'])} exercises · {working_sets(routine)} working sets · "
+        f"{warmups} warm-up{'' if warmups == 1 else 's'}</summary>"
+    )
+    lines = ["<details>", summary, "", "| # | Exercise | Warm-up | Working sets | Rest |", "| :---: | --- | --- | --- | :---: |"]
+    for i, ex in enumerate(routine["exercises"], start=1):
+        sets = set_list(ex)
+        warm = [s for s in sets if s.get("type") == "warmup"]
+        work = [s for s in sets if s.get("type") != "warmup"]
+        title = f"**{ex['exercise']}**"
+        if ex.get("notes"):
+            title += f"<br/><sub>{cell(ex['notes'])}</sub>"
+        if ex.get("set_type") == "warmup":
+            warm_text, work_text = str(len(sets)), f"<sub>warm-up only · {fmt_sets(sets)}</sub>"
+        else:
+            warm_text, work_text = str(len(warm)) if warm else "–", fmt_sets(work)
+        rest = ex.get("rest_seconds")
+        rest_text = f"{rest // 60}:{rest % 60:02d}" if rest is not None else "–"
+        lines.append(f"| {i} | {title} | {cell(warm_text)} | {cell(work_text)} | {rest_text} |")
+    lines += ["", "</details>"]
     return "\n".join(lines)
 
 
 def render_split(spec):
-    parts = [render_routine_table(routine) for routine in spec.get("routines", [])]
-    parts.append("### Overview")
-    parts.append("")
-    parts.append(render_overview_table(spec))
-    parts.append("")
+    templates_by_id = (
+        {t.get("id"): t for t in load_templates_cache()} if TEMPLATES_CACHE.is_file() else {}
+    )
     pull_date = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    parts.append(f"_Pulled from Hevy on {pull_date} UTC._")
+    parts = [render_badges(spec), "", "## The week", "", render_cycle(spec), "", render_glance(spec), ""]
+    volume, hits = muscle_volume(spec, templates_by_id)
+    if volume:
+        parts += [
+            "## Weekly volume",
+            "",
+            render_volume_chart(volume),
+            "",
+            "### Muscle map",
+            "",
+            "<sub>**●n** = n working sets with this as the primary muscle · ○ = hit as a secondary muscle</sub>",
+            "",
+            render_heatmap(spec, volume, hits),
+            "",
+        ]
+    parts += [
+        "## The routines",
+        "",
+        "> **Warm-up sets** on weighted exercises ramp up to the first working set:",
+        "> **50% × 7 → 75% × 5 → 90% × 1** of the working weight.",
+        "> Bodyweight and hold warm-ups are short, easy versions of the working set.",
+        "",
+    ]
+    for routine in spec.get("routines", []):
+        parts += [render_routine_card(routine), ""]
+    rest_num = len(spec["routines"]) + 1
+    parts += [f"> **Day {rest_num} · Rest** — always right after the cali day.", ""]
+    parts.append(f"<sub>Synced from Hevy on {pull_date} UTC · Hevy is the source of truth.</sub>")
     return "\n".join(parts)
 
 
